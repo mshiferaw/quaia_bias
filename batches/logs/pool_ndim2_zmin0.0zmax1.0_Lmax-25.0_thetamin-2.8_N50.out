@@ -1,0 +1,707 @@
+Starting batch job
+
+/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/mcfit/kernels.py:10: SyntaxWarning: invalid escape sequence '\l'
+  """Real deriv is wrt :math:`t`, complex deriv is wrt :math:`\ln t`"""
+Pixels masked by MC but not already by selfunc: 490
+G20.5_zmin0.0zmax1.0_Lmax-25.0: 0.46              29985 vs 55261
+
+Running new sampler...
+
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+0it [00:00, ?it/s]1it [00:00,  1.73it/s, bound: 0 | nc: 1 | ncall: 1501 | eff(%):  0.067 | loglstar:   -inf < -11430.127 <    inf | logz: -11438.134 +/-  0.073 | dlogz:    inf >  0.001]49it [00:01, 49.41it/s, bound: 0 | nc: 1 | ncall: 1549 | eff(%):  3.163 | loglstar:   -inf < -7998.286 <    inf | logz: -8006.325 +/-  0.073 | dlogz: 8047.722 >  0.001]95it [00:01, 60.04it/s, bound: 0 | nc: 1 | ncall: 1598 | eff(%):  5.945 | loglstar:   -inf < -5344.704 <    inf | logz: -5352.771 +/-  0.073 | dlogz: 5361.757 >  0.001]140it [00:02, 60.64it/s, bound: 0 | nc: 1 | ncall: 1648 | eff(%):  8.495 | loglstar:   -inf < -3767.319 <    inf | logz: -3775.418 +/-  0.073 | dlogz: 3855.326 >  0.001]188it [00:03, 62.59it/s, bound: 0 | nc: 1 | ncall: 1701 | eff(%): 11.052 | loglstar:   -inf < -2541.705 <    inf | logz: -2549.697 +/-  0.071 | dlogz: 2554.683 >  0.001]235it [00:04, 62.94it/s, bound: 0 | nc: 1 | ncall: 1752 | eff(%): 13.413 | loglstar:   -inf < -1803.939 <    inf | logz: -1811.948 +/-  0.071 | dlogz: 1816.814 >  0.001]283it [00:04, 65.95it/s, bound: 0 | nc: 1 | ncall: 1813 | eff(%): 15.609 | loglstar:   -inf < -1196.240 <    inf | logz: -1204.435 +/-  0.074 | dlogz: 1216.948 >  0.001]331it [00:05, 63.72it/s, bound: 0 | nc: 1 | ncall: 1868 | eff(%): 17.719 | loglstar:   -inf < -725.127 <    inf | logz: -733.354 +/-  0.074 | dlogz: 748.103 >  0.001]   378it [00:06, 63.68it/s, bound: 0 | nc: 1 | ncall: 1927 | eff(%): 19.616 | loglstar:   -inf < -435.076 <    inf | logz: -442.055 +/-  0.065 | dlogz: 444.779 >  0.001]423it [00:06, 63.02it/s, bound: 0 | nc: 1 | ncall: 1984 | eff(%): 21.321 | loglstar:   -inf < -418.633 <    inf | logz: -424.965 +/-  0.060 | dlogz: 427.358 >  0.001]470it [00:07, 58.96it/s, bound: 0 | nc: 1 | ncall: 2042 | eff(%): 23.017 | loglstar:   -inf < -397.354 <    inf | logz: -404.248 +/-  0.063 | dlogz: 406.867 >  0.001]518it [00:08, 58.45it/s, bound: 0 | nc: 6 | ncall: 2109 | eff(%): 24.561 | loglstar:   -inf < -375.716 <    inf | logz: -382.011 +/-  0.061 | dlogz: 384.302 >  0.001]565it [00:09, 54.61it/s, bound: 0 | nc: 1 | ncall: 2173 | eff(%): 26.001 | loglstar:   -inf < -349.657 <    inf | logz: -356.523 +/-  0.061 | dlogz: 358.886 >  0.001]613it [00:10, 57.03it/s, bound: 0 | nc: 1 | ncall: 2234 | eff(%): 27.440 | loglstar:   -inf < -329.677 <    inf | logz: -336.208 +/-  0.061 | dlogz: 338.513 >  0.001]661it [00:11, 55.32it/s, bound: 0 | nc: 1 | ncall: 2293 | eff(%): 28.827 | loglstar:   -inf < -309.286 <    inf | logz: -315.843 +/-  0.061 | dlogz: 318.104 >  0.001]706it [00:12, 53.42it/s, bound: 0 | nc: 1 | ncall: 2365 | eff(%): 29.852 | loglstar:   -inf < -291.791 <    inf | logz: -298.639 +/-  0.062 | dlogz: 300.958 >  0.001]753it [00:13, 47.52it/s, bound: 0 | nc: 1 | ncall: 2435 | eff(%): 30.924 | loglstar:   -inf < -274.837 <    inf | logz: -281.381 +/-  0.062 | dlogz: 283.552 >  0.001]800it [00:14, 43.08it/s, bound: 0 | nc: 5 | ncall: 2521 | eff(%): 31.733 | loglstar:   -inf < -256.059 <    inf | logz: -263.174 +/-  0.062 | dlogz: 265.480 >  0.001]848it [00:16, 41.81it/s, bound: 0 | nc: 2 | ncall: 2619 | eff(%): 32.379 | loglstar:   -inf < -237.857 <    inf | logz: -244.783 +/-  0.063 | dlogz: 246.983 >  0.001]896it [00:17, 43.70it/s, bound: 0 | nc: 2 | ncall: 2702 | eff(%): 33.161 | loglstar:   -inf < -216.076 <    inf | logz: -223.290 +/-  0.065 | dlogz: 225.584 >  0.001]944it [00:18, 44.22it/s, bound: 0 | nc: 2 | ncall: 2777 | eff(%): 33.994 | loglstar:   -inf < -202.259 <    inf | logz: -209.203 +/-  0.062 | dlogz: 211.284 >  0.001]992it [00:19, 40.64it/s, bound: 0 | nc: 1 | ncall: 2856 | eff(%): 34.734 | loglstar:   -inf < -182.269 <    inf | logz: -189.204 +/-  0.064 | dlogz: 191.305 >  0.001]1038it [00:20, 37.91it/s, bound: 0 | nc: 1 | ncall: 2960 | eff(%): 35.068 | loglstar:   -inf < -166.403 <    inf | logz: -173.321 +/-  0.064 | dlogz: 175.410 >  0.001]1086it [00:22, 35.72it/s, bound: 0 | nc: 1 | ncall: 3050 | eff(%): 35.607 | loglstar:   -inf < -141.885 <    inf | logz: -148.748 +/-  0.063 | dlogz: 150.705 >  0.001]1133it [00:23, 34.13it/s, bound: 0 | nc: 4 | ncall: 3150 | eff(%): 35.968 | loglstar:   -inf < -126.085 <    inf | logz: -132.596 +/-  0.061 | dlogz: 134.440 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+1181it [00:25, 31.32it/s, bound: 0 | nc: 3 | ncall: 3261 | eff(%): 36.216 | loglstar:   -inf < -109.557 <    inf | logz: -116.085 +/-  0.062 | dlogz: 117.885 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+1227it [00:26, 33.13it/s, bound: 0 | nc: 2 | ncall: 3365 | eff(%): 36.464 | loglstar:   -inf < -96.921 <    inf | logz: -103.491 +/-  0.061 | dlogz: 105.266 >  0.001] 1274it [00:28, 33.13it/s, bound: 0 | nc: 2 | ncall: 3489 | eff(%): 36.515 | loglstar:   -inf < -80.954 <    inf | logz: -87.984 +/-  0.064 | dlogz: 89.872 >  0.001]  1322it [00:29, 35.14it/s, bound: 0 | nc: 3 | ncall: 3617 | eff(%): 36.550 | loglstar:   -inf < -67.028 <    inf | logz: -73.475 +/-  0.062 | dlogz: 75.163 >  0.001]1369it [00:30, 35.30it/s, bound: 0 | nc: 2 | ncall: 3731 | eff(%): 36.693 | loglstar:   -inf < -55.798 <    inf | logz: -62.373 +/-  0.062 | dlogz: 64.045 >  0.001]1417it [00:31, 38.33it/s, bound: 0 | nc: 1 | ncall: 3848 | eff(%): 36.824 | loglstar:   -inf < -43.055 <    inf | logz: -50.443 +/-  0.064 | dlogz: 52.307 >  0.001]1465it [00:33, 36.89it/s, bound: 0 | nc: 2 | ncall: 3959 | eff(%): 37.004 | loglstar:   -inf < -36.964 <    inf | logz: -43.621 +/-  0.060 | dlogz: 45.237 >  0.001]1512it [00:34, 36.50it/s, bound: 0 | nc: 5 | ncall: 4100 | eff(%): 36.878 | loglstar:   -inf < -31.572 <    inf | logz: -37.255 +/-  0.058 | dlogz: 38.701 >  0.001]1559it [00:35, 37.50it/s, bound: 0 | nc: 4 | ncall: 4239 | eff(%): 36.778 | loglstar:   -inf < -23.508 <    inf | logz: -29.908 +/-  0.060 | dlogz: 31.390 >  0.001]1606it [00:37, 35.27it/s, bound: 0 | nc: 1 | ncall: 4348 | eff(%): 36.937 | loglstar:   -inf < -20.034 <    inf | logz: -25.650 +/-  0.057 | dlogz: 27.026 >  0.001]1652it [00:38, 34.13it/s, bound: 0 | nc: 5 | ncall: 4490 | eff(%): 36.793 | loglstar:   -inf < -15.371 <    inf | logz: -21.610 +/-  0.058 | dlogz: 23.005 >  0.001]1700it [00:40, 34.73it/s, bound: 0 | nc: 2 | ncall: 4641 | eff(%): 36.630 | loglstar:   -inf < -14.683 <    inf | logz: -19.234 +/-  0.054 | dlogz: 20.505 >  0.001]1747it [00:41, 31.86it/s, bound: 0 | nc: 7 | ncall: 4781 | eff(%): 36.540 | loglstar:   -inf < -14.565 <    inf | logz: -18.542 +/-  0.050 | dlogz: 19.772 >  0.001]1795it [00:43, 28.46it/s, bound: 0 | nc: 3 | ncall: 4954 | eff(%): 36.233 | loglstar:   -inf < -14.459 <    inf | logz: -18.105 +/-  0.048 | dlogz: 19.300 >  0.001]1841it [00:45, 27.91it/s, bound: 0 | nc: 6 | ncall: 5100 | eff(%): 36.098 | loglstar:   -inf < -14.314 <    inf | logz: -17.784 +/-  0.046 | dlogz: 18.946 >  0.001]1888it [00:47, 27.02it/s, bound: 0 | nc: 4 | ncall: 5266 | eff(%): 35.853 | loglstar:   -inf < -14.152 <    inf | logz: -17.508 +/-  0.045 | dlogz: 18.639 >  0.001]1935it [00:49, 27.54it/s, bound: 0 | nc: 1 | ncall: 5415 | eff(%): 35.734 | loglstar:   -inf < -13.942 <    inf | logz: -17.262 +/-  0.044 | dlogz: 18.361 >  0.001]1983it [00:50, 28.09it/s, bound: 0 | nc: 2 | ncall: 5560 | eff(%): 35.665 | loglstar:   -inf < -13.798 <    inf | logz: -17.033 +/-  0.043 | dlogz: 18.099 >  0.001]2030it [00:53, 24.20it/s, bound: 0 | nc: 1 | ncall: 5695 | eff(%): 35.645 | loglstar:   -inf < -13.591 <    inf | logz: -16.825 +/-  0.042 | dlogz: 17.860 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+2075it [01:00, 13.73it/s, bound: 0 | nc: 5 | ncall: 5887 | eff(%): 35.247 | loglstar:   -inf < -13.367 <    inf | logz: -16.629 +/-  0.041 | dlogz: 17.634 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+2121it [01:02, 14.83it/s, bound: 0 | nc: 1 | ncall: 6063 | eff(%): 34.983 | loglstar:   -inf < -13.150 <    inf | logz: -16.431 +/-  0.041 | dlogz: 17.405 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+2167it [01:03, 17.99it/s, bound: 0 | nc: 4 | ncall: 6248 | eff(%): 34.683 | loglstar:   -inf < -12.890 <    inf | logz: -16.231 +/-  0.041 | dlogz: 17.175 >  0.001]2214it [01:05, 19.92it/s, bound: 0 | nc: 1 | ncall: 6414 | eff(%): 34.518 | loglstar:   -inf < -12.641 <    inf | logz: -16.019 +/-  0.040 | dlogz: 16.931 >  0.001]2261it [01:06, 23.10it/s, bound: 0 | nc: 1 | ncall: 6624 | eff(%): 34.133 | loglstar:   -inf < -12.297 <    inf | logz: -15.801 +/-  0.040 | dlogz: 16.683 >  0.001]2307it [01:08, 24.93it/s, bound: 0 | nc: 7 | ncall: 6808 | eff(%): 33.887 | loglstar:   -inf < -11.871 <    inf | logz: -15.554 +/-  0.041 | dlogz: 16.406 >  0.001]2355it [01:10, 26.06it/s, bound: 0 | nc: 4 | ncall: 7026 | eff(%): 33.518 | loglstar:   -inf < -11.548 <    inf | logz: -15.284 +/-  0.041 | dlogz: 16.103 >  0.001]2403it [01:12, 25.15it/s, bound: 0 | nc: 7 | ncall: 7257 | eff(%): 33.113 | loglstar:   -inf < -11.204 <    inf | logz: -15.001 +/-  0.042 | dlogz: 15.789 >  0.001]2451it [01:14, 24.78it/s, bound: 0 | nc: 3 | ncall: 7514 | eff(%): 32.619 | loglstar:   -inf < -10.864 <    inf | logz: -14.702 +/-  0.042 | dlogz: 15.458 >  0.001]2499it [01:16, 25.19it/s, bound: 0 | nc: 6 | ncall: 7786 | eff(%): 32.096 | loglstar:   -inf < -10.486 <    inf | logz: -14.400 +/-  0.043 | dlogz: 15.124 >  0.001]2544it [01:17, 25.40it/s, bound: 0 | nc: 3 | ncall: 8023 | eff(%): 31.709 | loglstar:   -inf < -10.099 <    inf | logz: -14.108 +/-  0.043 | dlogz: 14.803 >  0.001]2591it [01:20, 22.93it/s, bound: 0 | nc: 5 | ncall: 8284 | eff(%): 31.277 | loglstar:   -inf < -9.618 <    inf | logz: -13.770 +/-  0.044 | dlogz: 14.434 >  0.001] 2638it [01:21, 24.43it/s, bound: 0 | nc: 11 | ncall: 8494 | eff(%): 31.057 | loglstar:   -inf < -9.319 <    inf | logz: -13.432 +/-  0.044 | dlogz: 14.065 >  0.001]2686it [01:23, 24.33it/s, bound: 0 | nc: 12 | ncall: 8801 | eff(%): 30.519 | loglstar:   -inf < -8.946 <    inf | logz: -13.087 +/-  0.045 | dlogz: 13.755 >  0.001]2734it [01:25, 25.15it/s, bound: 0 | nc: 1 | ncall: 9035 | eff(%): 30.260 | loglstar:   -inf < -8.522 <    inf | logz: -12.734 +/-  0.045 | dlogz: 13.371 >  0.001] 2782it [01:27, 24.25it/s, bound: 0 | nc: 8 | ncall: 9302 | eff(%): 29.908 | loglstar:   -inf < -8.105 <    inf | logz: -12.377 +/-  0.046 | dlogz: 12.982 >  0.001]2830it [01:30, 22.02it/s, bound: 0 | nc: 5 | ncall: 9639 | eff(%): 29.360 | loglstar:   -inf < -7.772 <    inf | logz: -12.018 +/-  0.046 | dlogz: 12.590 >  0.001]2876it [01:33, 18.96it/s, bound: 0 | nc: 5 | ncall: 9986 | eff(%): 28.800 | loglstar:   -inf < -7.540 <    inf | logz: -11.713 +/-  0.046 | dlogz: 12.253 >  0.001]2924it [01:36, 18.27it/s, bound: 0 | nc: 8 | ncall: 10321 | eff(%): 28.331 | loglstar:   -inf < -7.246 <    inf | logz: -11.415 +/-  0.046 | dlogz: 11.924 >  0.001]2971it [01:38, 19.45it/s, bound: 0 | nc: 10 | ncall: 10594 | eff(%): 28.044 | loglstar:   -inf < -6.942 <    inf | logz: -11.127 +/-  0.046 | dlogz: 11.604 >  0.001]3019it [01:40, 21.90it/s, bound: 0 | nc: 3 | ncall: 10925 | eff(%): 27.634 | loglstar:   -inf < -6.576 <    inf | logz: -10.832 +/-  0.046 | dlogz: 11.277 >  0.001] 3067it [01:42, 20.87it/s, bound: 0 | nc: 3 | ncall: 11187 | eff(%): 27.416 | loglstar:   -inf < -6.230 <    inf | logz: -10.524 +/-  0.046 | dlogz: 10.938 >  0.001]3115it [01:44, 21.70it/s, bound: 0 | nc: 2 | ncall: 11523 | eff(%): 27.033 | loglstar:   -inf < -5.963 <    inf | logz: -10.235 +/-  0.046 | dlogz: 10.616 >  0.001]3163it [01:48, 18.54it/s, bound: 0 | nc: 1 | ncall: 11890 | eff(%): 26.602 | loglstar:   -inf < -5.713 <    inf | logz: -9.958 +/-  0.046 | dlogz: 10.307 >  0.001] 3211it [01:50, 20.13it/s, bound: 0 | nc: 8 | ncall: 12257 | eff(%): 26.197 | loglstar:   -inf < -5.474 <    inf | logz: -9.699 +/-  0.046 | dlogz: 10.016 >  0.001]3259it [01:52, 19.82it/s, bound: 0 | nc: 2 | ncall: 12645 | eff(%): 25.773 | loglstar:   -inf < -5.244 <    inf | logz: -9.450 +/-  0.046 | dlogz:  9.735 >  0.001]3307it [01:56, 17.43it/s, bound: 0 | nc: 6 | ncall: 12966 | eff(%): 25.505 | loglstar:   -inf < -4.974 <    inf | logz: -9.207 +/-  0.046 | dlogz:  9.460 >  0.001]3355it [02:01, 13.32it/s, bound: 0 | nc: 10 | ncall: 13409 | eff(%): 25.021 | loglstar:   -inf < -4.699 <    inf | logz: -8.964 +/-  0.046 | dlogz:  9.185 >  0.001]3403it [02:06, 12.38it/s, bound: 0 | nc: 1 | ncall: 13887 | eff(%): 24.505 | loglstar:   -inf < -4.453 <    inf | logz: -8.727 +/-  0.046 | dlogz:  8.916 >  0.001] 3451it [02:10, 11.79it/s, bound: 0 | nc: 31 | ncall: 14440 | eff(%): 23.899 | loglstar:   -inf < -4.249 <    inf | logz: -8.497 +/-  0.046 | dlogz:  8.653 >  0.001]3499it [02:16, 10.81it/s, bound: 0 | nc: 18 | ncall: 14965 | eff(%): 23.381 | loglstar:   -inf < -4.100 <    inf | logz: -8.285 +/-  0.046 | dlogz:  8.409 >  0.001]3546it [02:20, 10.90it/s, bound: 0 | nc: 35 | ncall: 15531 | eff(%): 22.832 | loglstar:   -inf < -3.903 <    inf | logz: -8.086 +/-  0.046 | dlogz:  8.178 >  0.001]3594it [02:23, 11.62it/s, bound: 0 | nc: 25 | ncall: 16018 | eff(%): 22.437 | loglstar:   -inf < -3.735 <    inf | logz: -7.896 +/-  0.046 | dlogz:  7.956 >  0.001]3642it [02:29, 10.76it/s, bound: 0 | nc: 1 | ncall: 16479 | eff(%): 22.101 | loglstar:   -inf < -3.606 <    inf | logz: -7.716 +/-  0.046 | dlogz:  7.744 >  0.001] 3689it [02:38,  7.93it/s, bound: 0 | nc: 1 | ncall: 17039 | eff(%): 21.650 | loglstar:   -inf < -3.490 <    inf | logz: -7.554 +/-  0.046 | dlogz:  7.551 >  0.001]3737it [02:42,  8.84it/s, bound: 0 | nc: 7 | ncall: 17774 | eff(%): 21.025 | loglstar:   -inf < -3.361 <    inf | logz: -7.400 +/-  0.046 | dlogz:  7.364 >  0.001]3784it [02:47,  9.27it/s, bound: 0 | nc: 4 | ncall: 18271 | eff(%): 20.710 | loglstar:   -inf < -3.262 <    inf | logz: -7.258 +/-  0.046 | dlogz:  7.191 >  0.001]3831it [02:51,  9.75it/s, bound: 0 | nc: 7 | ncall: 18822 | eff(%): 20.354 | loglstar:   -inf < -3.116 <    inf | logz: -7.123 +/-  0.046 | dlogz:  7.024 >  0.001]3878it [02:55, 10.26it/s, bound: 0 | nc: 3 | ncall: 19398 | eff(%): 19.992 | loglstar:   -inf < -3.023 <    inf | logz: -6.993 +/-  0.046 | dlogz:  6.864 >  0.001]3926it [03:02,  8.99it/s, bound: 0 | nc: 9 | ncall: 19987 | eff(%): 19.643 | loglstar:   -inf < -2.928 <    inf | logz: -6.869 +/-  0.045 | dlogz:  6.708 >  0.001]3973it [03:09,  7.95it/s, bound: 0 | nc: 8 | ncall: 20739 | eff(%): 19.157 | loglstar:   -inf < -2.845 <    inf | logz: -6.755 +/-  0.045 | dlogz:  6.563 >  0.001]4018it [03:15,  8.04it/s, bound: 0 | nc: 5 | ncall: 21392 | eff(%): 18.783 | loglstar:   -inf < -2.737 <    inf | logz: -6.651 +/-  0.045 | dlogz:  6.428 >  0.001]4066it [03:20,  8.41it/s, bound: 0 | nc: 10 | ncall: 22055 | eff(%): 18.436 | loglstar:   -inf < -2.656 <    inf | logz: -6.544 +/-  0.045 | dlogz:  6.290 >  0.001]4114it [03:27,  7.69it/s, bound: 0 | nc: 3 | ncall: 22703 | eff(%): 18.121 | loglstar:   -inf < -2.581 <    inf | logz: -6.443 +/-  0.045 | dlogz:  6.157 >  0.001] 4160it [03:37,  6.44it/s, bound: 0 | nc: 6 | ncall: 23446 | eff(%): 17.743 | loglstar:   -inf < -2.497 <    inf | logz: -6.351 +/-  0.045 | dlogz:  6.034 >  0.001]4208it [03:44,  6.54it/s, bound: 0 | nc: 1 | ncall: 24303 | eff(%): 17.315 | loglstar:   -inf < -2.429 <    inf | logz: -6.260 +/-  0.045 | dlogz:  5.911 >  0.001]4255it [03:50,  6.94it/s, bound: 0 | nc: 26 | ncall: 25083 | eff(%): 16.964 | loglstar:   -inf < -2.316 <    inf | logz: -6.173 +/-  0.045 | dlogz:  5.793 >  0.001]4300it [03:56,  7.16it/s, bound: 0 | nc: 16 | ncall: 25770 | eff(%): 16.686 | loglstar:   -inf < -2.236 <    inf | logz: -6.091 +/-  0.045 | dlogz:  5.681 >  0.001]4348it [04:03,  7.08it/s, bound: 0 | nc: 9 | ncall: 26532 | eff(%): 16.388 | loglstar:   -inf < -2.155 <    inf | logz: -6.006 +/-  0.044 | dlogz:  5.566 >  0.001] 4396it [04:09,  7.37it/s, bound: 0 | nc: 4 | ncall: 27308 | eff(%): 16.098 | loglstar:   -inf < -2.103 <    inf | logz: -5.926 +/-  0.044 | dlogz:  5.453 >  0.001]4443it [04:14,  7.79it/s, bound: 0 | nc: 34 | ncall: 28132 | eff(%): 15.793 | loglstar:   -inf < -2.024 <    inf | logz: -5.850 +/-  0.044 | dlogz:  5.347 >  0.001]4490it [04:23,  6.75it/s, bound: 0 | nc: 4 | ncall: 28837 | eff(%): 15.570 | loglstar:   -inf < -1.958 <    inf | logz: -5.777 +/-  0.044 | dlogz:  5.243 >  0.001] 4538it [04:29,  7.07it/s, bound: 0 | nc: 22 | ncall: 29746 | eff(%): 15.256 | loglstar:   -inf < -1.871 <    inf | logz: -5.705 +/-  0.044 | dlogz:  5.139 >  0.001]4586it [04:34,  7.56it/s, bound: 0 | nc: 14 | ncall: 30529 | eff(%): 15.022 | loglstar:   -inf < -1.808 <    inf | logz: -5.634 +/-  0.044 | dlogz:  5.037 >  0.001]4633it [04:42,  7.23it/s, bound: 0 | nc: 48 | ncall: 31461 | eff(%): 14.726 | loglstar:   -inf < -1.723 <    inf | logz: -5.567 +/-  0.044 | dlogz:  4.940 >  0.001]4679it [04:50,  6.61it/s, bound: 0 | nc: 30 | ncall: 32437 | eff(%): 14.425 | loglstar:   -inf < -1.665 <    inf | logz: -5.503 +/-  0.044 | dlogz:  4.845 >  0.001]4724it [04:59,  6.15it/s, bound: 0 | nc: 119 | ncall: 33605 | eff(%): 14.057 | loglstar:   -inf < -1.602 <    inf | logz: -5.442 +/-  0.044 | dlogz:  4.755 >  0.001]4770it [05:15,  4.55it/s, bound: 0 | nc: 15 | ncall: 34901 | eff(%): 13.667 | loglstar:   -inf < -1.526 <    inf | logz: -5.381 +/-  0.044 | dlogz:  4.664 >  0.001] 4818it [05:23,  4.98it/s, bound: 0 | nc: 1 | ncall: 36211 | eff(%): 13.305 | loglstar:   -inf < -1.452 <    inf | logz: -5.319 +/-  0.044 | dlogz:  4.571 >  0.001] 4866it [05:35,  4.56it/s, bound: 0 | nc: 18 | ncall: 37337 | eff(%): 13.033 | loglstar:   -inf < -1.389 <    inf | logz: -5.258 +/-  0.044 | dlogz:  4.479 >  0.001]4913it [05:45,  4.65it/s, bound: 0 | nc: 6 | ncall: 38791 | eff(%): 12.665 | loglstar:   -inf < -1.327 <    inf | logz: -5.200 +/-  0.044 | dlogz:  4.391 >  0.001] 4961it [05:55,  4.70it/s, bound: 0 | nc: 27 | ncall: 40210 | eff(%): 12.338 | loglstar:   -inf < -1.280 <    inf | logz: -5.143 +/-  0.044 | dlogz:  4.303 >  0.001]5006it [06:04,  4.67it/s, bound: 0 | nc: 42 | ncall: 41456 | eff(%): 12.075 | loglstar:   -inf < -1.225 <    inf | logz: -5.091 +/-  0.044 | dlogz:  4.222 >  0.001]5053it [06:10,  5.47it/s, bound: 0 | nc: 6 | ncall: 42785 | eff(%): 11.810 | loglstar:   -inf < -1.160 <    inf | logz: -5.039 +/-  0.044 | dlogz:  4.139 >  0.001] 5101it [06:22,  4.90it/s, bound: 0 | nc: 109 | ncall: 43795 | eff(%): 11.647 | loglstar:   -inf < -1.098 <    inf | logz: -4.986 +/-  0.044 | dlogz:  4.056 >  0.001]5148it [06:31,  4.95it/s, bound: 0 | nc: 47 | ncall: 45042 | eff(%): 11.429 | loglstar:   -inf < -1.040 <    inf | logz: -4.935 +/-  0.044 | dlogz:  3.976 >  0.001] 5196it [06:38,  5.46it/s, bound: 0 | nc: 44 | ncall: 46217 | eff(%): 11.243 | loglstar:   -inf < -0.991 <    inf | logz: -4.885 +/-  0.044 | dlogz:  3.895 >  0.001]5243it [06:52,  4.62it/s, bound: 0 | nc: 19 | ncall: 47496 | eff(%): 11.039 | loglstar:   -inf < -0.936 <    inf | logz: -4.837 +/-  0.044 | dlogz:  3.817 >  0.001]5291it [07:02,  4.64it/s, bound: 0 | nc: 24 | ncall: 48982 | eff(%): 10.802 | loglstar:   -inf < -0.877 <    inf | logz: -4.790 +/-  0.044 | dlogz:  3.740 >  0.001]5338it [07:14,  4.39it/s, bound: 0 | nc: 48 | ncall: 50376 | eff(%): 10.596 | loglstar:   -inf < -0.816 <    inf | logz: -4.744 +/-  0.044 | dlogz:  3.665 >  0.001]5382it [07:26,  4.12it/s, bound: 0 | nc: 46 | ncall: 52085 | eff(%): 10.333 | loglstar:   -inf < -0.767 <    inf | logz: -4.702 +/-  0.044 | dlogz:  3.595 >  0.001]5430it [07:38,  4.09it/s, bound: 0 | nc: 3 | ncall: 53905 | eff(%): 10.073 | loglstar:   -inf < -0.718 <    inf | logz: -4.657 +/-  0.044 | dlogz:  3.521 >  0.001] 5477it [07:38,  5.81it/s, bound: 1 | nc: 67 | ncall: 55584 | eff(%):  9.854 | loglstar:   -inf < -0.663 <    inf | logz: -4.614 +/-  0.044 | dlogz:  3.449 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+5485it [07:39,  6.08it/s, bound: 1 | nc: 1 | ncall: 55598 | eff(%):  9.865 | loglstar:   -inf < -0.654 <    inf | logz: -4.607 +/-  0.044 | dlogz:  3.437 >  0.001] 5526it [07:39,  8.76it/s, bound: 1 | nc: 4 | ncall: 55665 | eff(%):  9.927 | loglstar:   -inf < -0.610 <    inf | logz: -4.571 +/-  0.044 | dlogz:  3.375 >  0.001]5573it [07:40, 12.83it/s, bound: 1 | nc: 1 | ncall: 55762 | eff(%):  9.994 | loglstar:   -inf < -0.562 <    inf | logz: -4.530 +/-  0.044 | dlogz:  3.305 >  0.001]5621it [07:41, 17.71it/s, bound: 1 | nc: 2 | ncall: 55856 | eff(%): 10.063 | loglstar:   -inf < -0.518 <    inf | logz: -4.489 +/-  0.044 | dlogz:  3.235 >  0.001]5668it [07:41, 23.81it/s, bound: 1 | nc: 2 | ncall: 55959 | eff(%): 10.129 | loglstar:   -inf < -0.482 <    inf | logz: -4.451 +/-  0.044 | dlogz:  3.168 >  0.001]5715it [07:42, 27.33it/s, bound: 1 | nc: 2 | ncall: 56054 | eff(%): 10.196 | loglstar:   -inf < -0.438 <    inf | logz: -4.413 +/-  0.044 | dlogz:  3.102 >  0.001]5763it [07:43, 34.42it/s, bound: 1 | nc: 2 | ncall: 56174 | eff(%): 10.259 | loglstar:   -inf < -0.403 <    inf | logz: -4.376 +/-  0.044 | dlogz:  3.036 >  0.001]5810it [07:44, 38.55it/s, bound: 1 | nc: 7 | ncall: 56290 | eff(%): 10.322 | loglstar:   -inf < -0.372 <    inf | logz: -4.341 +/-  0.044 | dlogz:  2.973 >  0.001]5858it [07:44, 44.87it/s, bound: 1 | nc: 2 | ncall: 56387 | eff(%): 10.389 | loglstar:   -inf < -0.331 <    inf | logz: -4.306 +/-  0.044 | dlogz:  2.910 >  0.001]5904it [07:45, 47.71it/s, bound: 1 | nc: 7 | ncall: 56494 | eff(%): 10.451 | loglstar:   -inf < -0.296 <    inf | logz: -4.274 +/-  0.044 | dlogz:  2.850 >  0.001]5952it [07:46, 50.30it/s, bound: 1 | nc: 2 | ncall: 56598 | eff(%): 10.516 | loglstar:   -inf < -0.267 <    inf | logz: -4.241 +/-  0.044 | dlogz:  2.789 >  0.001]6000it [07:47, 50.24it/s, bound: 1 | nc: 5 | ncall: 56721 | eff(%): 10.578 | loglstar:   -inf < -0.227 <    inf | logz: -4.209 +/-  0.044 | dlogz:  2.730 >  0.001]6046it [07:48, 46.72it/s, bound: 1 | nc: 1 | ncall: 56829 | eff(%): 10.639 | loglstar:   -inf < -0.197 <    inf | logz: -4.179 +/-  0.044 | dlogz:  2.673 >  0.001]6091it [07:49, 49.02it/s, bound: 1 | nc: 2 | ncall: 56967 | eff(%): 10.692 | loglstar:   -inf < -0.170 <    inf | logz: -4.151 +/-  0.044 | dlogz:  2.619 >  0.001]6137it [07:49, 63.77it/s, bound: 2 | nc: 3 | ncall: 57096 | eff(%): 10.749 | loglstar:   -inf < -0.145 <    inf | logz: -4.123 +/-  0.044 | dlogz:  2.565 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+6148it [07:50, 48.84it/s, bound: 2 | nc: 3 | ncall: 57123 | eff(%): 10.763 | loglstar:   -inf < -0.137 <    inf | logz: -4.117 +/-  0.044 | dlogz:  2.552 >  0.001]6186it [07:51, 50.65it/s, bound: 2 | nc: 2 | ncall: 57206 | eff(%): 10.814 | loglstar:   -inf < -0.118 <    inf | logz: -4.095 +/-  0.044 | dlogz:  2.509 >  0.001]6234it [07:51, 53.98it/s, bound: 2 | nc: 1 | ncall: 57310 | eff(%): 10.878 | loglstar:   -inf < -0.096 <    inf | logz: -4.067 +/-  0.044 | dlogz:  2.454 >  0.001]6282it [07:52, 60.51it/s, bound: 2 | nc: 2 | ncall: 57408 | eff(%): 10.943 | loglstar:   -inf < -0.073 <    inf | logz: -4.041 +/-  0.044 | dlogz:  2.401 >  0.001]6330it [07:53, 58.69it/s, bound: 2 | nc: 1 | ncall: 57505 | eff(%): 11.008 | loglstar:   -inf < -0.055 <    inf | logz: -4.016 +/-  0.044 | dlogz:  2.349 >  0.001]6378it [07:53, 65.83it/s, bound: 2 | nc: 3 | ncall: 57607 | eff(%): 11.072 | loglstar:   -inf < -0.039 <    inf | logz: -3.992 +/-  0.044 | dlogz:  2.299 >  0.001]6425it [07:54, 63.42it/s, bound: 2 | nc: 2 | ncall: 57688 | eff(%): 11.137 | loglstar:   -inf < -0.020 <    inf | logz: -3.969 +/-  0.044 | dlogz:  2.250 >  0.001]6473it [07:55, 58.38it/s, bound: 2 | nc: 1 | ncall: 57784 | eff(%): 11.202 | loglstar:   -inf < -0.006 <    inf | logz: -3.946 +/-  0.044 | dlogz:  2.201 >  0.001]6521it [07:57, 43.44it/s, bound: 2 | nc: 1 | ncall: 57923 | eff(%): 11.258 | loglstar:   -inf <  0.017 <    inf | logz: -3.925 +/-  0.044 | dlogz:  2.154 >  0.001]6568it [07:58, 45.86it/s, bound: 2 | nc: 3 | ncall: 58070 | eff(%): 11.310 | loglstar:   -inf <  0.037 <    inf | logz: -3.904 +/-  0.044 | dlogz:  2.108 >  0.001]6613it [07:59, 42.36it/s, bound: 2 | nc: 2 | ncall: 58204 | eff(%): 11.362 | loglstar:   -inf <  0.060 <    inf | logz: -3.885 +/-  0.044 | dlogz:  2.065 >  0.001]6660it [08:00, 41.65it/s, bound: 2 | nc: 5 | ncall: 58354 | eff(%): 11.413 | loglstar:   -inf <  0.089 <    inf | logz: -3.866 +/-  0.044 | dlogz:  2.021 >  0.001]6708it [08:01, 46.57it/s, bound: 2 | nc: 1 | ncall: 58480 | eff(%): 11.471 | loglstar:   -inf <  0.115 <    inf | logz: -3.846 +/-  0.044 | dlogz:  1.976 >  0.001]6753it [08:01, 60.39it/s, bound: 3 | nc: 1 | ncall: 58609 | eff(%): 11.522 | loglstar:   -inf <  0.146 <    inf | logz: -3.828 +/-  0.044 | dlogz:  1.935 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+6764it [08:02, 49.27it/s, bound: 3 | nc: 2 | ncall: 58629 | eff(%): 11.537 | loglstar:   -inf <  0.151 <    inf | logz: -3.824 +/-  0.044 | dlogz:  1.925 >  0.001]6800it [08:03, 39.10it/s, bound: 3 | nc: 4 | ncall: 58708 | eff(%): 11.583 | loglstar:   -inf <  0.172 <    inf | logz: -3.810 +/-  0.044 | dlogz:  1.893 >  0.001]6847it [08:04, 43.19it/s, bound: 3 | nc: 4 | ncall: 58846 | eff(%): 11.635 | loglstar:   -inf <  0.202 <    inf | logz: -3.792 +/-  0.044 | dlogz:  1.851 >  0.001]6895it [08:05, 49.26it/s, bound: 3 | nc: 3 | ncall: 58985 | eff(%): 11.689 | loglstar:   -inf <  0.256 <    inf | logz: -3.774 +/-  0.044 | dlogz:  1.809 >  0.001]6942it [08:06, 48.88it/s, bound: 3 | nc: 9 | ncall: 59110 | eff(%): 11.744 | loglstar:   -inf <  0.309 <    inf | logz: -3.756 +/-  0.044 | dlogz:  1.768 >  0.001]6989it [08:07, 47.91it/s, bound: 3 | nc: 12 | ncall: 59275 | eff(%): 11.791 | loglstar:   -inf <  0.355 <    inf | logz: -3.738 +/-  0.044 | dlogz:  1.728 >  0.001]7037it [08:08, 52.27it/s, bound: 3 | nc: 2 | ncall: 59406 | eff(%): 11.846 | loglstar:   -inf <  0.402 <    inf | logz: -3.720 +/-  0.044 | dlogz:  1.687 >  0.001] 7084it [08:09, 47.77it/s, bound: 3 | nc: 1 | ncall: 59542 | eff(%): 11.897 | loglstar:   -inf <  0.454 <    inf | logz: -3.702 +/-  0.044 | dlogz:  1.647 >  0.001]7131it [08:10, 46.45it/s, bound: 3 | nc: 3 | ncall: 59742 | eff(%): 11.936 | loglstar:   -inf <  0.509 <    inf | logz: -3.685 +/-  0.044 | dlogz:  1.607 >  0.001]7178it [08:11, 44.26it/s, bound: 3 | nc: 11 | ncall: 59929 | eff(%): 11.978 | loglstar:   -inf <  0.559 <    inf | logz: -3.667 +/-  0.044 | dlogz:  1.568 >  0.001]7226it [08:12, 43.80it/s, bound: 3 | nc: 1 | ncall: 60083 | eff(%): 12.027 | loglstar:   -inf <  0.612 <    inf | logz: -3.648 +/-  0.044 | dlogz:  1.529 >  0.001] 7273it [08:12, 57.60it/s, bound: 4 | nc: 1 | ncall: 60230 | eff(%): 12.075 | loglstar:   -inf <  0.658 <    inf | logz: -3.630 +/-  0.044 | dlogz:  1.490 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+7283it [08:13, 48.09it/s, bound: 4 | nc: 3 | ncall: 60248 | eff(%): 12.088 | loglstar:   -inf <  0.664 <    inf | logz: -3.626 +/-  0.044 | dlogz:  1.482 >  0.001]7321it [08:14, 40.14it/s, bound: 4 | nc: 4 | ncall: 60327 | eff(%): 12.136 | loglstar:   -inf <  0.705 <    inf | logz: -3.612 +/-  0.045 | dlogz:  1.451 >  0.001]7369it [08:15, 46.13it/s, bound: 4 | nc: 1 | ncall: 60450 | eff(%): 12.190 | loglstar:   -inf <  0.738 <    inf | logz: -3.594 +/-  0.045 | dlogz:  1.413 >  0.001]7416it [08:16, 52.32it/s, bound: 4 | nc: 4 | ncall: 60559 | eff(%): 12.246 | loglstar:   -inf <  0.778 <    inf | logz: -3.576 +/-  0.045 | dlogz:  1.377 >  0.001]7464it [08:17, 50.54it/s, bound: 4 | nc: 1 | ncall: 60661 | eff(%): 12.304 | loglstar:   -inf <  0.829 <    inf | logz: -3.559 +/-  0.045 | dlogz:  1.340 >  0.001]7511it [08:17, 53.01it/s, bound: 4 | nc: 7 | ncall: 60804 | eff(%): 12.353 | loglstar:   -inf <  0.867 <    inf | logz: -3.541 +/-  0.045 | dlogz:  1.304 >  0.001]7559it [08:18, 53.37it/s, bound: 4 | nc: 2 | ncall: 60933 | eff(%): 12.405 | loglstar:   -inf <  0.905 <    inf | logz: -3.524 +/-  0.045 | dlogz:  1.268 >  0.001]7607it [08:19, 58.68it/s, bound: 4 | nc: 4 | ncall: 61084 | eff(%): 12.453 | loglstar:   -inf <  0.951 <    inf | logz: -3.506 +/-  0.045 | dlogz:  1.233 >  0.001]7654it [08:20, 59.59it/s, bound: 4 | nc: 1 | ncall: 61202 | eff(%): 12.506 | loglstar:   -inf <  1.000 <    inf | logz: -3.489 +/-  0.045 | dlogz:  1.199 >  0.001]7702it [08:20, 65.87it/s, bound: 4 | nc: 4 | ncall: 61338 | eff(%): 12.557 | loglstar:   -inf <  1.033 <    inf | logz: -3.472 +/-  0.045 | dlogz:  1.165 >  0.001]7750it [08:22, 53.74it/s, bound: 4 | nc: 15 | ncall: 61470 | eff(%): 12.608 | loglstar:   -inf <  1.077 <    inf | logz: -3.455 +/-  0.045 | dlogz:  1.131 >  0.001]7797it [08:23, 49.08it/s, bound: 4 | nc: 1 | ncall: 61600 | eff(%): 12.657 | loglstar:   -inf <  1.115 <    inf | logz: -3.439 +/-  0.045 | dlogz:  1.099 >  0.001] 7844it [08:23, 64.49it/s, bound: 5 | nc: 3 | ncall: 61773 | eff(%): 12.698 | loglstar:   -inf <  1.148 <    inf | logz: -3.422 +/-  0.045 | dlogz:  1.068 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+7856it [08:23, 53.31it/s, bound: 5 | nc: 1 | ncall: 61794 | eff(%): 12.713 | loglstar:   -inf <  1.153 <    inf | logz: -3.418 +/-  0.045 | dlogz:  1.060 >  0.001]7892it [08:24, 58.80it/s, bound: 5 | nc: 2 | ncall: 61870 | eff(%): 12.756 | loglstar:   -inf <  1.186 <    inf | logz: -3.406 +/-  0.045 | dlogz:  1.036 >  0.001]7938it [08:24, 68.51it/s, bound: 5 | nc: 2 | ncall: 61962 | eff(%): 12.811 | loglstar:   -inf <  1.214 <    inf | logz: -3.390 +/-  0.045 | dlogz:  1.007 >  0.001]7986it [08:25, 74.51it/s, bound: 5 | nc: 1 | ncall: 62067 | eff(%): 12.867 | loglstar:   -inf <  1.248 <    inf | logz: -3.374 +/-  0.045 | dlogz:  0.976 >  0.001]8032it [08:26, 59.24it/s, bound: 5 | nc: 3 | ncall: 62160 | eff(%): 12.921 | loglstar:   -inf <  1.282 <    inf | logz: -3.359 +/-  0.045 | dlogz:  0.948 >  0.001]8080it [08:27, 52.05it/s, bound: 5 | nc: 1 | ncall: 62258 | eff(%): 12.978 | loglstar:   -inf <  1.316 <    inf | logz: -3.344 +/-  0.045 | dlogz:  0.919 >  0.001]8128it [08:28, 50.80it/s, bound: 5 | nc: 2 | ncall: 62392 | eff(%): 13.027 | loglstar:   -inf <  1.342 <    inf | logz: -3.328 +/-  0.046 | dlogz:  0.891 >  0.001]8174it [08:29, 53.16it/s, bound: 5 | nc: 1 | ncall: 62505 | eff(%): 13.077 | loglstar:   -inf <  1.372 <    inf | logz: -3.314 +/-  0.046 | dlogz:  0.865 >  0.001]8222it [08:30, 46.29it/s, bound: 5 | nc: 2 | ncall: 62627 | eff(%): 13.129 | loglstar:   -inf <  1.416 <    inf | logz: -3.299 +/-  0.046 | dlogz:  0.838 >  0.001]8270it [08:31, 52.94it/s, bound: 5 | nc: 1 | ncall: 62758 | eff(%): 13.178 | loglstar:   -inf <  1.445 <    inf | logz: -3.284 +/-  0.046 | dlogz:  0.812 >  0.001]8318it [08:32, 50.49it/s, bound: 5 | nc: 3 | ncall: 62874 | eff(%): 13.230 | loglstar:   -inf <  1.471 <    inf | logz: -3.270 +/-  0.046 | dlogz:  0.786 >  0.001]8366it [08:34, 42.27it/s, bound: 5 | nc: 1 | ncall: 63007 | eff(%): 13.278 | loglstar:   -inf <  1.501 <    inf | logz: -3.255 +/-  0.046 | dlogz:  0.761 >  0.001]8414it [08:35, 44.48it/s, bound: 5 | nc: 3 | ncall: 63160 | eff(%): 13.322 | loglstar:   -inf <  1.526 <    inf | logz: -3.242 +/-  0.046 | dlogz:  0.737 >  0.001]8461it [08:35, 58.40it/s, bound: 6 | nc: 4 | ncall: 63294 | eff(%): 13.368 | loglstar:   -inf <  1.554 <    inf | logz: -3.228 +/-  0.046 | dlogz:  0.714 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+8472it [08:36, 42.49it/s, bound: 6 | nc: 1 | ncall: 63318 | eff(%): 13.380 | loglstar:   -inf <  1.559 <    inf | logz: -3.225 +/-  0.046 | dlogz:  0.708 >  0.001]8510it [08:36, 45.96it/s, bound: 6 | nc: 1 | ncall: 63378 | eff(%): 13.427 | loglstar:   -inf <  1.579 <    inf | logz: -3.214 +/-  0.046 | dlogz:  0.690 >  0.001]8557it [08:37, 48.20it/s, bound: 6 | nc: 5 | ncall: 63496 | eff(%): 13.476 | loglstar:   -inf <  1.602 <    inf | logz: -3.202 +/-  0.046 | dlogz:  0.669 >  0.001]8605it [08:38, 50.03it/s, bound: 6 | nc: 9 | ncall: 63625 | eff(%): 13.525 | loglstar:   -inf <  1.628 <    inf | logz: -3.189 +/-  0.046 | dlogz:  0.647 >  0.001]8653it [08:39, 51.64it/s, bound: 6 | nc: 3 | ncall: 63743 | eff(%): 13.575 | loglstar:   -inf <  1.656 <    inf | logz: -3.176 +/-  0.046 | dlogz:  0.626 >  0.001]8701it [08:41, 40.46it/s, bound: 6 | nc: 4 | ncall: 63869 | eff(%): 13.623 | loglstar:   -inf <  1.679 <    inf | logz: -3.164 +/-  0.046 | dlogz:  0.606 >  0.001]8749it [08:42, 42.37it/s, bound: 6 | nc: 7 | ncall: 64023 | eff(%): 13.665 | loglstar:   -inf <  1.704 <    inf | logz: -3.151 +/-  0.046 | dlogz:  0.586 >  0.001]8796it [08:42, 49.98it/s, bound: 6 | nc: 3 | ncall: 64162 | eff(%): 13.709 | loglstar:   -inf <  1.729 <    inf | logz: -3.140 +/-  0.046 | dlogz:  0.567 >  0.001]8842it [08:43, 52.48it/s, bound: 6 | nc: 8 | ncall: 64276 | eff(%): 13.756 | loglstar:   -inf <  1.751 <    inf | logz: -3.128 +/-  0.046 | dlogz:  0.549 >  0.001]8889it [08:44, 55.46it/s, bound: 6 | nc: 1 | ncall: 64387 | eff(%): 13.806 | loglstar:   -inf <  1.771 <    inf | logz: -3.117 +/-  0.046 | dlogz:  0.531 >  0.001]8936it [08:45, 50.80it/s, bound: 6 | nc: 2 | ncall: 64530 | eff(%): 13.848 | loglstar:   -inf <  1.790 <    inf | logz: -3.106 +/-  0.046 | dlogz:  0.514 >  0.001]8983it [08:46, 50.27it/s, bound: 6 | nc: 2 | ncall: 64692 | eff(%): 13.886 | loglstar:   -inf <  1.810 <    inf | logz: -3.095 +/-  0.047 | dlogz:  0.497 >  0.001]9030it [08:46, 66.02it/s, bound: 7 | nc: 4 | ncall: 64847 | eff(%): 13.925 | loglstar:   -inf <  1.828 <    inf | logz: -3.085 +/-  0.047 | dlogz:  0.481 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+9041it [08:47, 45.33it/s, bound: 7 | nc: 3 | ncall: 64877 | eff(%): 13.936 | loglstar:   -inf <  1.833 <    inf | logz: -3.083 +/-  0.047 | dlogz:  0.477 >  0.001]9079it [08:48, 43.83it/s, bound: 7 | nc: 7 | ncall: 64972 | eff(%): 13.974 | loglstar:   -inf <  1.847 <    inf | logz: -3.074 +/-  0.047 | dlogz:  0.465 >  0.001]9127it [08:49, 45.40it/s, bound: 7 | nc: 1 | ncall: 65094 | eff(%): 14.021 | loglstar:   -inf <  1.863 <    inf | logz: -3.064 +/-  0.047 | dlogz:  0.449 >  0.001]9175it [08:50, 44.21it/s, bound: 7 | nc: 2 | ncall: 65242 | eff(%): 14.063 | loglstar:   -inf <  1.877 <    inf | logz: -3.054 +/-  0.047 | dlogz:  0.434 >  0.001]9221it [08:51, 45.68it/s, bound: 7 | nc: 1 | ncall: 65398 | eff(%): 14.100 | loglstar:   -inf <  1.894 <    inf | logz: -3.045 +/-  0.047 | dlogz:  0.420 >  0.001]9268it [08:52, 43.57it/s, bound: 7 | nc: 1 | ncall: 65531 | eff(%): 14.143 | loglstar:   -inf <  1.915 <    inf | logz: -3.036 +/-  0.047 | dlogz:  0.407 >  0.001]9316it [08:54, 41.76it/s, bound: 7 | nc: 5 | ncall: 65728 | eff(%): 14.174 | loglstar:   -inf <  1.931 <    inf | logz: -3.026 +/-  0.047 | dlogz:  0.393 >  0.001]9363it [08:55, 39.35it/s, bound: 7 | nc: 3 | ncall: 65908 | eff(%): 14.206 | loglstar:   -inf <  1.944 <    inf | logz: -3.017 +/-  0.047 | dlogz:  0.380 >  0.001]9411it [08:56, 42.62it/s, bound: 7 | nc: 5 | ncall: 66105 | eff(%): 14.236 | loglstar:   -inf <  1.956 <    inf | logz: -3.009 +/-  0.047 | dlogz:  0.367 >  0.001]9459it [08:57, 39.70it/s, bound: 7 | nc: 5 | ncall: 66262 | eff(%): 14.275 | loglstar:   -inf <  1.967 <    inf | logz: -3.000 +/-  0.047 | dlogz:  0.355 >  0.001]9506it [08:57, 52.69it/s, bound: 8 | nc: 2 | ncall: 66441 | eff(%): 14.307 | loglstar:   -inf <  1.981 <    inf | logz: -2.992 +/-  0.047 | dlogz:  0.344 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+9516it [08:58, 42.88it/s, bound: 8 | nc: 1 | ncall: 66463 | eff(%): 14.318 | loglstar:   -inf <  1.987 <    inf | logz: -2.990 +/-  0.047 | dlogz:  0.341 >  0.001]9555it [08:59, 47.90it/s, bound: 8 | nc: 1 | ncall: 66547 | eff(%): 14.358 | loglstar:   -inf <  2.001 <    inf | logz: -2.984 +/-  0.047 | dlogz:  0.332 >  0.001]9603it [08:59, 57.56it/s, bound: 8 | nc: 4 | ncall: 66640 | eff(%): 14.410 | loglstar:   -inf <  2.018 <    inf | logz: -2.976 +/-  0.047 | dlogz:  0.321 >  0.001]9650it [09:00, 59.20it/s, bound: 8 | nc: 2 | ncall: 66752 | eff(%): 14.456 | loglstar:   -inf <  2.033 <    inf | logz: -2.968 +/-  0.047 | dlogz:  0.310 >  0.001]9696it [09:01, 51.14it/s, bound: 8 | nc: 2 | ncall: 66870 | eff(%): 14.500 | loglstar:   -inf <  2.042 <    inf | logz: -2.961 +/-  0.047 | dlogz:  0.300 >  0.001]9744it [09:02, 53.00it/s, bound: 8 | nc: 1 | ncall: 67022 | eff(%): 14.539 | loglstar:   -inf <  2.052 <    inf | logz: -2.954 +/-  0.047 | dlogz:  0.290 >  0.001]9791it [09:03, 51.24it/s, bound: 8 | nc: 7 | ncall: 67152 | eff(%): 14.580 | loglstar:   -inf <  2.065 <    inf | logz: -2.947 +/-  0.047 | dlogz:  0.281 >  0.001]9836it [09:04, 47.98it/s, bound: 8 | nc: 3 | ncall: 67277 | eff(%): 14.620 | loglstar:   -inf <  2.077 <    inf | logz: -2.940 +/-  0.047 | dlogz:  0.272 >  0.001]9884it [09:05, 43.15it/s, bound: 8 | nc: 1 | ncall: 67427 | eff(%): 14.659 | loglstar:   -inf <  2.088 <    inf | logz: -2.933 +/-  0.047 | dlogz:  0.263 >  0.001]9932it [09:06, 44.32it/s, bound: 8 | nc: 3 | ncall: 67578 | eff(%): 14.697 | loglstar:   -inf <  2.096 <    inf | logz: -2.927 +/-  0.047 | dlogz:  0.254 >  0.001]9980it [09:08, 39.47it/s, bound: 8 | nc: 4 | ncall: 67709 | eff(%): 14.740 | loglstar:   -inf <  2.109 <    inf | logz: -2.920 +/-  0.047 | dlogz:  0.245 >  0.001]10027it [09:09, 40.76it/s, bound: 8 | nc: 2 | ncall: 67904 | eff(%): 14.766 | loglstar:   -inf <  2.116 <    inf | logz: -2.914 +/-  0.047 | dlogz:  0.237 >  0.001]10074it [09:09, 54.42it/s, bound: 9 | nc: 6 | ncall: 68073 | eff(%): 14.799 | loglstar:   -inf <  2.125 <    inf | logz: -2.908 +/-  0.047 | dlogz:  0.230 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+10085it [09:10, 36.64it/s, bound: 9 | nc: 3 | ncall: 68094 | eff(%): 14.810 | loglstar:   -inf <  2.127 <    inf | logz: -2.907 +/-  0.047 | dlogz:  0.228 >  0.001]10123it [09:11, 37.81it/s, bound: 9 | nc: 8 | ncall: 68243 | eff(%): 14.834 | loglstar:   -inf <  2.133 <    inf | logz: -2.902 +/-  0.047 | dlogz:  0.222 >  0.001]10170it [09:14, 26.06it/s, bound: 9 | nc: 10 | ncall: 68418 | eff(%): 14.865 | loglstar:   -inf <  2.143 <    inf | logz: -2.897 +/-  0.047 | dlogz:  0.215 >  0.001]10218it [09:17, 23.56it/s, bound: 9 | nc: 11 | ncall: 68596 | eff(%): 14.896 | loglstar:   -inf <  2.152 <    inf | logz: -2.891 +/-  0.048 | dlogz:  0.207 >  0.001]10265it [09:18, 25.13it/s, bound: 9 | nc: 5 | ncall: 68834 | eff(%): 14.913 | loglstar:   -inf <  2.161 <    inf | logz: -2.886 +/-  0.048 | dlogz:  0.201 >  0.001] 10313it [09:19, 28.54it/s, bound: 9 | nc: 6 | ncall: 69019 | eff(%): 14.942 | loglstar:   -inf <  2.171 <    inf | logz: -2.881 +/-  0.048 | dlogz:  0.194 >  0.001]10360it [09:21, 29.59it/s, bound: 9 | nc: 11 | ncall: 69184 | eff(%): 14.975 | loglstar:   -inf <  2.179 <    inf | logz: -2.876 +/-  0.048 | dlogz:  0.188 >  0.001]10407it [09:22, 30.49it/s, bound: 9 | nc: 2 | ncall: 69379 | eff(%): 15.000 | loglstar:   -inf <  2.185 <    inf | logz: -2.871 +/-  0.048 | dlogz:  0.182 >  0.001] 10454it [09:23, 41.57it/s, bound: 10 | nc: 13 | ncall: 69580 | eff(%): 15.024 | loglstar:   -inf <  2.191 <    inf | logz: -2.866 +/-  0.048 | dlogz:  0.176 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+10464it [09:23, 33.69it/s, bound: 10 | nc: 1 | ncall: 69608 | eff(%): 15.033 | loglstar:   -inf <  2.193 <    inf | logz: -2.865 +/-  0.048 | dlogz:  0.175 >  0.001] 10503it [09:24, 34.70it/s, bound: 10 | nc: 2 | ncall: 69734 | eff(%): 15.062 | loglstar:   -inf <  2.198 <    inf | logz: -2.861 +/-  0.048 | dlogz:  0.170 >  0.001]10551it [09:25, 41.31it/s, bound: 10 | nc: 2 | ncall: 69890 | eff(%): 15.097 | loglstar:   -inf <  2.204 <    inf | logz: -2.857 +/-  0.048 | dlogz:  0.164 >  0.001]10597it [09:27, 38.23it/s, bound: 10 | nc: 1 | ncall: 70029 | eff(%): 15.132 | loglstar:   -inf <  2.210 <    inf | logz: -2.853 +/-  0.048 | dlogz:  0.159 >  0.001]10643it [09:28, 42.17it/s, bound: 10 | nc: 1 | ncall: 70184 | eff(%): 15.164 | loglstar:   -inf <  2.216 <    inf | logz: -2.849 +/-  0.048 | dlogz:  0.154 >  0.001]10690it [09:29, 42.95it/s, bound: 10 | nc: 1 | ncall: 70350 | eff(%): 15.195 | loglstar:   -inf <  2.222 <    inf | logz: -2.845 +/-  0.048 | dlogz:  0.149 >  0.001]10738it [09:30, 43.97it/s, bound: 10 | nc: 2 | ncall: 70508 | eff(%): 15.229 | loglstar:   -inf <  2.231 <    inf | logz: -2.840 +/-  0.048 | dlogz:  0.144 >  0.001]10786it [09:31, 38.25it/s, bound: 10 | nc: 2 | ncall: 70666 | eff(%): 15.263 | loglstar:   -inf <  2.238 <    inf | logz: -2.837 +/-  0.048 | dlogz:  0.139 >  0.001]10834it [09:34, 29.36it/s, bound: 10 | nc: 2 | ncall: 70847 | eff(%): 15.292 | loglstar:   -inf <  2.245 <    inf | logz: -2.833 +/-  0.048 | dlogz:  0.135 >  0.001]10881it [09:35, 29.21it/s, bound: 10 | nc: 1 | ncall: 71042 | eff(%): 15.316 | loglstar:   -inf <  2.250 <    inf | logz: -2.829 +/-  0.048 | dlogz:  0.130 >  0.001]10928it [09:36, 39.49it/s, bound: 11 | nc: 3 | ncall: 71233 | eff(%): 15.341 | loglstar:   -inf <  2.256 <    inf | logz: -2.826 +/-  0.048 | dlogz:  0.126 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+10937it [09:38, 22.53it/s, bound: 11 | nc: 2 | ncall: 71266 | eff(%): 15.347 | loglstar:   -inf <  2.257 <    inf | logz: -2.825 +/-  0.048 | dlogz:  0.125 >  0.001]10977it [09:40, 21.96it/s, bound: 11 | nc: 9 | ncall: 71521 | eff(%): 15.348 | loglstar:   -inf <  2.263 <    inf | logz: -2.822 +/-  0.048 | dlogz:  0.122 >  0.001]11025it [09:42, 21.22it/s, bound: 11 | nc: 2 | ncall: 71743 | eff(%): 15.367 | loglstar:   -inf <  2.268 <    inf | logz: -2.819 +/-  0.048 | dlogz:  0.118 >  0.001]11073it [09:45, 20.19it/s, bound: 11 | nc: 4 | ncall: 72037 | eff(%): 15.371 | loglstar:   -inf <  2.273 <    inf | logz: -2.815 +/-  0.048 | dlogz:  0.114 >  0.001]11120it [09:47, 21.15it/s, bound: 11 | nc: 13 | ncall: 72401 | eff(%): 15.359 | loglstar:   -inf <  2.277 <    inf | logz: -2.812 +/-  0.048 | dlogz:  0.110 >  0.001]11166it [09:50, 17.87it/s, bound: 11 | nc: 10 | ncall: 72679 | eff(%): 15.363 | loglstar:   -inf <  2.282 <    inf | logz: -2.809 +/-  0.048 | dlogz:  0.107 >  0.001]11212it [09:51, 24.98it/s, bound: 12 | nc: 6 | ncall: 72967 | eff(%): 15.366 | loglstar:   -inf <  2.286 <    inf | logz: -2.806 +/-  0.048 | dlogz:  0.104 >  0.001] /oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+11222it [09:52, 21.89it/s, bound: 12 | nc: 5 | ncall: 73002 | eff(%): 15.372 | loglstar:   -inf <  2.287 <    inf | logz: -2.806 +/-  0.048 | dlogz:  0.103 >  0.001]11259it [09:53, 24.70it/s, bound: 12 | nc: 6 | ncall: 73153 | eff(%): 15.391 | loglstar:   -inf <  2.290 <    inf | logz: -2.804 +/-  0.048 | dlogz:  0.100 >  0.001]11307it [09:54, 28.35it/s, bound: 12 | nc: 1 | ncall: 73321 | eff(%): 15.421 | loglstar:   -inf <  2.295 <    inf | logz: -2.801 +/-  0.048 | dlogz:  0.097 >  0.001]11355it [09:55, 30.76it/s, bound: 12 | nc: 6 | ncall: 73504 | eff(%): 15.448 | loglstar:   -inf <  2.300 <    inf | logz: -2.798 +/-  0.048 | dlogz:  0.094 >  0.001]11401it [09:57, 31.42it/s, bound: 12 | nc: 3 | ncall: 73692 | eff(%): 15.471 | loglstar:   -inf <  2.304 <    inf | logz: -2.795 +/-  0.048 | dlogz:  0.091 >  0.001]11449it [09:58, 32.76it/s, bound: 12 | nc: 3 | ncall: 73860 | eff(%): 15.501 | loglstar:   -inf <  2.307 <    inf | logz: -2.793 +/-  0.048 | dlogz:  0.088 >  0.001]11496it [10:00, 30.94it/s, bound: 12 | nc: 1 | ncall: 74048 | eff(%): 15.525 | loglstar:   -inf <  2.312 <    inf | logz: -2.790 +/-  0.048 | dlogz:  0.085 >  0.001]11544it [10:01, 30.80it/s, bound: 12 | nc: 2 | ncall: 74257 | eff(%): 15.546 | loglstar:   -inf <  2.316 <    inf | logz: -2.788 +/-  0.048 | dlogz:  0.082 >  0.001]11591it [10:02, 41.82it/s, bound: 13 | nc: 5 | ncall: 74472 | eff(%): 15.564 | loglstar:   -inf <  2.319 <    inf | logz: -2.786 +/-  0.048 | dlogz:  0.080 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+11601it [10:03, 31.22it/s, bound: 13 | nc: 1 | ncall: 74506 | eff(%): 15.571 | loglstar:   -inf <  2.319 <    inf | logz: -2.785 +/-  0.048 | dlogz:  0.079 >  0.001]11639it [10:04, 30.96it/s, bound: 13 | nc: 1 | ncall: 74613 | eff(%): 15.599 | loglstar:   -inf <  2.322 <    inf | logz: -2.783 +/-  0.048 | dlogz:  0.077 >  0.001]11687it [10:06, 28.74it/s, bound: 13 | nc: 2 | ncall: 74787 | eff(%): 15.627 | loglstar:   -inf <  2.326 <    inf | logz: -2.781 +/-  0.048 | dlogz:  0.075 >  0.001]11735it [10:08, 24.22it/s, bound: 13 | nc: 2 | ncall: 74967 | eff(%): 15.654 | loglstar:   -inf <  2.329 <    inf | logz: -2.779 +/-  0.048 | dlogz:  0.072 >  0.001]11783it [10:10, 27.05it/s, bound: 13 | nc: 8 | ncall: 75192 | eff(%): 15.671 | loglstar:   -inf <  2.332 <    inf | logz: -2.777 +/-  0.048 | dlogz:  0.070 >  0.001]11829it [10:12, 26.17it/s, bound: 13 | nc: 3 | ncall: 75392 | eff(%): 15.690 | loglstar:   -inf <  2.334 <    inf | logz: -2.775 +/-  0.048 | dlogz:  0.068 >  0.001]11877it [10:13, 27.36it/s, bound: 13 | nc: 11 | ncall: 75579 | eff(%): 15.715 | loglstar:   -inf <  2.336 <    inf | logz: -2.773 +/-  0.048 | dlogz:  0.066 >  0.001]11925it [10:14, 30.41it/s, bound: 13 | nc: 2 | ncall: 75787 | eff(%): 15.735 | loglstar:   -inf <  2.339 <    inf | logz: -2.771 +/-  0.048 | dlogz:  0.063 >  0.001] 11972it [10:15, 40.83it/s, bound: 14 | nc: 6 | ncall: 75991 | eff(%): 15.754 | loglstar:   -inf <  2.342 <    inf | logz: -2.769 +/-  0.048 | dlogz:  0.061 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+11981it [10:15, 35.24it/s, bound: 14 | nc: 3 | ncall: 76022 | eff(%): 15.760 | loglstar:   -inf <  2.343 <    inf | logz: -2.769 +/-  0.048 | dlogz:  0.061 >  0.001]12020it [10:16, 40.26it/s, bound: 14 | nc: 1 | ncall: 76105 | eff(%): 15.794 | loglstar:   -inf <  2.344 <    inf | logz: -2.767 +/-  0.048 | dlogz:  0.059 >  0.001]12068it [10:17, 45.76it/s, bound: 14 | nc: 1 | ncall: 76217 | eff(%): 15.834 | loglstar:   -inf <  2.347 <    inf | logz: -2.766 +/-  0.048 | dlogz:  0.058 >  0.001]12116it [10:18, 51.31it/s, bound: 14 | nc: 2 | ncall: 76329 | eff(%): 15.873 | loglstar:   -inf <  2.349 <    inf | logz: -2.764 +/-  0.048 | dlogz:  0.056 >  0.001]12161it [10:19, 48.38it/s, bound: 14 | nc: 6 | ncall: 76440 | eff(%): 15.909 | loglstar:   -inf <  2.352 <    inf | logz: -2.763 +/-  0.048 | dlogz:  0.054 >  0.001]12208it [10:20, 43.41it/s, bound: 14 | nc: 1 | ncall: 76572 | eff(%): 15.943 | loglstar:   -inf <  2.354 <    inf | logz: -2.761 +/-  0.048 | dlogz:  0.052 >  0.001]12256it [10:21, 42.12it/s, bound: 14 | nc: 1 | ncall: 76702 | eff(%): 15.979 | loglstar:   -inf <  2.356 <    inf | logz: -2.759 +/-  0.048 | dlogz:  0.051 >  0.001]12304it [10:22, 46.37it/s, bound: 14 | nc: 1 | ncall: 76839 | eff(%): 16.013 | loglstar:   -inf <  2.358 <    inf | logz: -2.758 +/-  0.048 | dlogz:  0.049 >  0.001]12352it [10:23, 48.00it/s, bound: 14 | nc: 4 | ncall: 76954 | eff(%): 16.051 | loglstar:   -inf <  2.361 <    inf | logz: -2.757 +/-  0.048 | dlogz:  0.047 >  0.001]12398it [10:24, 46.52it/s, bound: 14 | nc: 7 | ncall: 77097 | eff(%): 16.081 | loglstar:   -inf <  2.364 <    inf | logz: -2.755 +/-  0.048 | dlogz:  0.046 >  0.001]12444it [10:26, 37.04it/s, bound: 14 | nc: 2 | ncall: 77257 | eff(%): 16.107 | loglstar:   -inf <  2.366 <    inf | logz: -2.754 +/-  0.048 | dlogz:  0.045 >  0.001]12492it [10:27, 34.81it/s, bound: 14 | nc: 7 | ncall: 77455 | eff(%): 16.128 | loglstar:   -inf <  2.368 <    inf | logz: -2.753 +/-  0.048 | dlogz:  0.043 >  0.001]12538it [10:28, 46.40it/s, bound: 15 | nc: 2 | ncall: 77632 | eff(%): 16.151 | loglstar:   -inf <  2.370 <    inf | logz: -2.751 +/-  0.048 | dlogz:  0.042 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+12548it [10:29, 28.57it/s, bound: 15 | nc: 1 | ncall: 77654 | eff(%): 16.159 | loglstar:   -inf <  2.370 <    inf | logz: -2.751 +/-  0.048 | dlogz:  0.042 >  0.001]12586it [10:30, 33.36it/s, bound: 15 | nc: 1 | ncall: 77790 | eff(%): 16.179 | loglstar:   -inf <  2.372 <    inf | logz: -2.750 +/-  0.048 | dlogz:  0.040 >  0.001]12631it [10:31, 36.65it/s, bound: 15 | nc: 12 | ncall: 77913 | eff(%): 16.212 | loglstar:   -inf <  2.374 <    inf | logz: -2.749 +/-  0.048 | dlogz:  0.039 >  0.001]12678it [10:32, 40.46it/s, bound: 15 | nc: 1 | ncall: 78046 | eff(%): 16.244 | loglstar:   -inf <  2.376 <    inf | logz: -2.748 +/-  0.048 | dlogz:  0.038 >  0.001] 12725it [10:33, 41.18it/s, bound: 15 | nc: 2 | ncall: 78194 | eff(%): 16.274 | loglstar:   -inf <  2.377 <    inf | logz: -2.747 +/-  0.048 | dlogz:  0.037 >  0.001]12772it [10:34, 41.75it/s, bound: 15 | nc: 2 | ncall: 78330 | eff(%): 16.305 | loglstar:   -inf <  2.379 <    inf | logz: -2.746 +/-  0.048 | dlogz:  0.036 >  0.001]12820it [10:35, 44.95it/s, bound: 15 | nc: 2 | ncall: 78494 | eff(%): 16.332 | loglstar:   -inf <  2.380 <    inf | logz: -2.745 +/-  0.048 | dlogz:  0.035 >  0.001]12866it [10:36, 43.45it/s, bound: 15 | nc: 8 | ncall: 78658 | eff(%): 16.357 | loglstar:   -inf <  2.382 <    inf | logz: -2.744 +/-  0.048 | dlogz:  0.033 >  0.001]12914it [10:37, 46.32it/s, bound: 15 | nc: 1 | ncall: 78788 | eff(%): 16.391 | loglstar:   -inf <  2.383 <    inf | logz: -2.743 +/-  0.048 | dlogz:  0.032 >  0.001]12961it [10:38, 45.45it/s, bound: 15 | nc: 1 | ncall: 78936 | eff(%): 16.420 | loglstar:   -inf <  2.385 <    inf | logz: -2.742 +/-  0.048 | dlogz:  0.031 >  0.001]13009it [10:39, 43.15it/s, bound: 15 | nc: 1 | ncall: 79093 | eff(%): 16.448 | loglstar:   -inf <  2.386 <    inf | logz: -2.741 +/-  0.048 | dlogz:  0.030 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+13056it [10:41, 42.81it/s, bound: 16 | nc: 4 | ncall: 79254 | eff(%): 16.474 | loglstar:   -inf <  2.388 <    inf | logz: -2.740 +/-  0.048 | dlogz:  0.029 >  0.001]13104it [10:42, 40.78it/s, bound: 16 | nc: 1 | ncall: 79389 | eff(%): 16.506 | loglstar:   -inf <  2.389 <    inf | logz: -2.739 +/-  0.048 | dlogz:  0.029 >  0.001]13152it [10:43, 37.11it/s, bound: 16 | nc: 5 | ncall: 79551 | eff(%): 16.533 | loglstar:   -inf <  2.390 <    inf | logz: -2.738 +/-  0.048 | dlogz:  0.028 >  0.001]13200it [10:44, 42.20it/s, bound: 16 | nc: 2 | ncall: 79706 | eff(%): 16.561 | loglstar:   -inf <  2.391 <    inf | logz: -2.737 +/-  0.048 | dlogz:  0.027 >  0.001]13248it [10:45, 42.93it/s, bound: 16 | nc: 5 | ncall: 79859 | eff(%): 16.589 | loglstar:   -inf <  2.392 <    inf | logz: -2.736 +/-  0.048 | dlogz:  0.026 >  0.001]13296it [10:46, 43.23it/s, bound: 16 | nc: 4 | ncall: 80023 | eff(%): 16.615 | loglstar:   -inf <  2.393 <    inf | logz: -2.736 +/-  0.048 | dlogz:  0.025 >  0.001]13342it [10:48, 39.99it/s, bound: 16 | nc: 5 | ncall: 80178 | eff(%): 16.640 | loglstar:   -inf <  2.394 <    inf | logz: -2.735 +/-  0.048 | dlogz:  0.024 >  0.001]13390it [10:49, 39.52it/s, bound: 16 | nc: 3 | ncall: 80357 | eff(%): 16.663 | loglstar:   -inf <  2.395 <    inf | logz: -2.734 +/-  0.048 | dlogz:  0.024 >  0.001]13438it [10:50, 40.03it/s, bound: 16 | nc: 2 | ncall: 80489 | eff(%): 16.695 | loglstar:   -inf <  2.397 <    inf | logz: -2.733 +/-  0.048 | dlogz:  0.023 >  0.001]13485it [10:51, 40.74it/s, bound: 16 | nc: 1 | ncall: 80649 | eff(%): 16.721 | loglstar:   -inf <  2.398 <    inf | logz: -2.733 +/-  0.048 | dlogz:  0.022 >  0.001]13532it [10:51, 53.64it/s, bound: 17 | nc: 4 | ncall: 80843 | eff(%): 16.739 | loglstar:   -inf <  2.398 <    inf | logz: -2.732 +/-  0.048 | dlogz:  0.021 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+13542it [10:52, 38.51it/s, bound: 17 | nc: 2 | ncall: 80865 | eff(%): 16.746 | loglstar:   -inf <  2.399 <    inf | logz: -2.732 +/-  0.048 | dlogz:  0.021 >  0.001]13580it [10:54, 37.26it/s, bound: 17 | nc: 3 | ncall: 80989 | eff(%): 16.768 | loglstar:   -inf <  2.399 <    inf | logz: -2.732 +/-  0.048 | dlogz:  0.021 >  0.001]13628it [10:55, 37.04it/s, bound: 17 | nc: 14 | ncall: 81162 | eff(%): 16.791 | loglstar:   -inf <  2.400 <    inf | logz: -2.731 +/-  0.048 | dlogz:  0.020 >  0.001]13676it [10:56, 37.33it/s, bound: 17 | nc: 2 | ncall: 81333 | eff(%): 16.815 | loglstar:   -inf <  2.401 <    inf | logz: -2.730 +/-  0.048 | dlogz:  0.019 >  0.001] 13722it [10:57, 38.53it/s, bound: 17 | nc: 7 | ncall: 81500 | eff(%): 16.837 | loglstar:   -inf <  2.402 <    inf | logz: -2.730 +/-  0.048 | dlogz:  0.019 >  0.001]13770it [11:00, 29.11it/s, bound: 17 | nc: 1 | ncall: 81663 | eff(%): 16.862 | loglstar:   -inf <  2.403 <    inf | logz: -2.729 +/-  0.048 | dlogz:  0.018 >  0.001]13817it [11:01, 29.45it/s, bound: 17 | nc: 1 | ncall: 81896 | eff(%): 16.871 | loglstar:   -inf <  2.404 <    inf | logz: -2.729 +/-  0.048 | dlogz:  0.018 >  0.001]13865it [11:03, 27.61it/s, bound: 17 | nc: 1 | ncall: 82078 | eff(%): 16.892 | loglstar:   -inf <  2.405 <    inf | logz: -2.728 +/-  0.048 | dlogz:  0.017 >  0.001]13913it [11:04, 30.74it/s, bound: 17 | nc: 1 | ncall: 82262 | eff(%): 16.913 | loglstar:   -inf <  2.406 <    inf | logz: -2.728 +/-  0.048 | dlogz:  0.017 >  0.001]13958it [11:05, 40.80it/s, bound: 18 | nc: 1 | ncall: 82427 | eff(%): 16.934 | loglstar:   -inf <  2.407 <    inf | logz: -2.727 +/-  0.048 | dlogz:  0.016 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+13967it [11:06, 33.86it/s, bound: 18 | nc: 4 | ncall: 82450 | eff(%): 16.940 | loglstar:   -inf <  2.407 <    inf | logz: -2.727 +/-  0.048 | dlogz:  0.016 >  0.001]14006it [11:07, 34.99it/s, bound: 18 | nc: 11 | ncall: 82558 | eff(%): 16.965 | loglstar:   -inf <  2.407 <    inf | logz: -2.727 +/-  0.048 | dlogz:  0.016 >  0.001]14051it [11:07, 41.17it/s, bound: 18 | nc: 1 | ncall: 82675 | eff(%): 16.995 | loglstar:   -inf <  2.408 <    inf | logz: -2.726 +/-  0.048 | dlogz:  0.015 >  0.001] 14099it [11:08, 48.11it/s, bound: 18 | nc: 3 | ncall: 82784 | eff(%): 17.031 | loglstar:   -inf <  2.409 <    inf | logz: -2.726 +/-  0.048 | dlogz:  0.015 >  0.001]14146it [11:09, 51.74it/s, bound: 18 | nc: 2 | ncall: 82891 | eff(%): 17.066 | loglstar:   -inf <  2.409 <    inf | logz: -2.725 +/-  0.048 | dlogz:  0.014 >  0.001]14194it [11:09, 54.71it/s, bound: 18 | nc: 1 | ncall: 83000 | eff(%): 17.101 | loglstar:   -inf <  2.410 <    inf | logz: -2.725 +/-  0.048 | dlogz:  0.014 >  0.001]14242it [11:10, 53.68it/s, bound: 18 | nc: 2 | ncall: 83120 | eff(%): 17.134 | loglstar:   -inf <  2.411 <    inf | logz: -2.724 +/-  0.048 | dlogz:  0.013 >  0.001]14290it [11:12, 50.07it/s, bound: 18 | nc: 10 | ncall: 83266 | eff(%): 17.162 | loglstar:   -inf <  2.412 <    inf | logz: -2.724 +/-  0.048 | dlogz:  0.013 >  0.001]14336it [11:13, 48.87it/s, bound: 18 | nc: 6 | ncall: 83408 | eff(%): 17.188 | loglstar:   -inf <  2.412 <    inf | logz: -2.724 +/-  0.048 | dlogz:  0.012 >  0.001] 14382it [11:14, 45.99it/s, bound: 18 | nc: 1 | ncall: 83541 | eff(%): 17.215 | loglstar:   -inf <  2.413 <    inf | logz: -2.723 +/-  0.048 | dlogz:  0.012 >  0.001]14430it [11:15, 40.16it/s, bound: 18 | nc: 8 | ncall: 83722 | eff(%): 17.236 | loglstar:   -inf <  2.414 <    inf | logz: -2.723 +/-  0.048 | dlogz:  0.012 >  0.001]14478it [11:16, 40.46it/s, bound: 18 | nc: 3 | ncall: 83891 | eff(%): 17.258 | loglstar:   -inf <  2.414 <    inf | logz: -2.723 +/-  0.048 | dlogz:  0.011 >  0.001]14525it [11:17, 53.32it/s, bound: 19 | nc: 1 | ncall: 84065 | eff(%): 17.278 | loglstar:   -inf <  2.415 <    inf | logz: -2.722 +/-  0.048 | dlogz:  0.011 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+14535it [11:18, 40.07it/s, bound: 19 | nc: 1 | ncall: 84089 | eff(%): 17.285 | loglstar:   -inf <  2.415 <    inf | logz: -2.722 +/-  0.048 | dlogz:  0.011 >  0.001]14574it [11:18, 41.98it/s, bound: 19 | nc: 1 | ncall: 84186 | eff(%): 17.312 | loglstar:   -inf <  2.416 <    inf | logz: -2.722 +/-  0.048 | dlogz:  0.011 >  0.001]14622it [11:19, 50.27it/s, bound: 19 | nc: 4 | ncall: 84280 | eff(%): 17.349 | loglstar:   -inf <  2.416 <    inf | logz: -2.722 +/-  0.048 | dlogz:  0.010 >  0.001]14668it [11:20, 52.66it/s, bound: 19 | nc: 2 | ncall: 84373 | eff(%): 17.385 | loglstar:   -inf <  2.417 <    inf | logz: -2.721 +/-  0.048 | dlogz:  0.010 >  0.001]14715it [11:21, 49.98it/s, bound: 19 | nc: 1 | ncall: 84481 | eff(%): 17.418 | loglstar:   -inf <  2.418 <    inf | logz: -2.721 +/-  0.048 | dlogz:  0.010 >  0.001]14762it [11:21, 59.32it/s, bound: 19 | nc: 1 | ncall: 84596 | eff(%): 17.450 | loglstar:   -inf <  2.418 <    inf | logz: -2.721 +/-  0.048 | dlogz:  0.009 >  0.001]14810it [11:22, 65.60it/s, bound: 19 | nc: 3 | ncall: 84693 | eff(%): 17.487 | loglstar:   -inf <  2.419 <    inf | logz: -2.720 +/-  0.048 | dlogz:  0.009 >  0.001]14858it [11:23, 59.16it/s, bound: 19 | nc: 2 | ncall: 84786 | eff(%): 17.524 | loglstar:   -inf <  2.420 <    inf | logz: -2.720 +/-  0.048 | dlogz:  0.009 >  0.001]14906it [11:23, 65.53it/s, bound: 19 | nc: 2 | ncall: 84916 | eff(%): 17.554 | loglstar:   -inf <  2.420 <    inf | logz: -2.720 +/-  0.048 | dlogz:  0.009 >  0.001]14952it [11:24, 61.37it/s, bound: 19 | nc: 2 | ncall: 85005 | eff(%): 17.590 | loglstar:   -inf <  2.420 <    inf | logz: -2.720 +/-  0.048 | dlogz:  0.008 >  0.001]15000it [11:25, 63.00it/s, bound: 19 | nc: 1 | ncall: 85155 | eff(%): 17.615 | loglstar:   -inf <  2.421 <    inf | logz: -2.719 +/-  0.048 | dlogz:  0.008 >  0.001]15047it [11:26, 63.67it/s, bound: 19 | nc: 2 | ncall: 85280 | eff(%): 17.644 | loglstar:   -inf <  2.422 <    inf | logz: -2.719 +/-  0.048 | dlogz:  0.008 >  0.001]15095it [11:27, 50.99it/s, bound: 19 | nc: 2 | ncall: 85397 | eff(%): 17.676 | loglstar:   -inf <  2.423 <    inf | logz: -2.719 +/-  0.048 | dlogz:  0.007 >  0.001]15142it [11:28, 46.04it/s, bound: 19 | nc: 2 | ncall: 85536 | eff(%): 17.702 | loglstar:   -inf <  2.423 <    inf | logz: -2.719 +/-  0.048 | dlogz:  0.007 >  0.001]15187it [11:28, 60.00it/s, bound: 20 | nc: 4 | ncall: 85683 | eff(%): 17.725 | loglstar:   -inf <  2.424 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.007 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+15198it [11:29, 50.74it/s, bound: 20 | nc: 1 | ncall: 85703 | eff(%): 17.733 | loglstar:   -inf <  2.424 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.007 >  0.001]15236it [11:30, 55.04it/s, bound: 20 | nc: 1 | ncall: 85784 | eff(%): 17.761 | loglstar:   -inf <  2.424 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.007 >  0.001]15282it [11:30, 62.01it/s, bound: 20 | nc: 2 | ncall: 85896 | eff(%): 17.791 | loglstar:   -inf <  2.424 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.007 >  0.001]15330it [11:31, 66.07it/s, bound: 20 | nc: 1 | ncall: 85998 | eff(%): 17.826 | loglstar:   -inf <  2.425 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.006 >  0.001]15378it [11:32, 63.74it/s, bound: 20 | nc: 1 | ncall: 86113 | eff(%): 17.858 | loglstar:   -inf <  2.425 <    inf | logz: -2.718 +/-  0.048 | dlogz:  0.006 >  0.001]15424it [11:32, 61.95it/s, bound: 20 | nc: 2 | ncall: 86229 | eff(%): 17.887 | loglstar:   -inf <  2.426 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.006 >  0.001]15472it [11:33, 59.47it/s, bound: 20 | nc: 4 | ncall: 86346 | eff(%): 17.919 | loglstar:   -inf <  2.426 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.006 >  0.001]15520it [11:34, 57.60it/s, bound: 20 | nc: 2 | ncall: 86456 | eff(%): 17.951 | loglstar:   -inf <  2.427 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.006 >  0.001]15566it [11:35, 59.27it/s, bound: 20 | nc: 3 | ncall: 86593 | eff(%): 17.976 | loglstar:   -inf <  2.427 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.005 >  0.001]15613it [11:36, 52.01it/s, bound: 20 | nc: 1 | ncall: 86720 | eff(%): 18.004 | loglstar:   -inf <  2.427 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.005 >  0.001]15660it [11:37, 55.29it/s, bound: 20 | nc: 5 | ncall: 86872 | eff(%): 18.027 | loglstar:   -inf <  2.428 <    inf | logz: -2.717 +/-  0.048 | dlogz:  0.005 >  0.001]15707it [11:38, 47.86it/s, bound: 20 | nc: 1 | ncall: 86990 | eff(%): 18.056 | loglstar:   -inf <  2.428 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.005 >  0.001]15755it [11:39, 49.64it/s, bound: 20 | nc: 4 | ncall: 87145 | eff(%): 18.079 | loglstar:   -inf <  2.428 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.005 >  0.001]15802it [11:39, 65.16it/s, bound: 21 | nc: 5 | ncall: 87273 | eff(%): 18.106 | loglstar:   -inf <  2.429 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.005 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+15813it [11:40, 55.99it/s, bound: 21 | nc: 1 | ncall: 87291 | eff(%): 18.115 | loglstar:   -inf <  2.429 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.005 >  0.001]15850it [11:40, 64.28it/s, bound: 21 | nc: 1 | ncall: 87363 | eff(%): 18.143 | loglstar:   -inf <  2.429 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.005 >  0.001]15898it [11:41, 71.38it/s, bound: 21 | nc: 2 | ncall: 87433 | eff(%): 18.183 | loglstar:   -inf <  2.430 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.004 >  0.001]15946it [11:41, 79.52it/s, bound: 21 | nc: 3 | ncall: 87521 | eff(%): 18.220 | loglstar:   -inf <  2.430 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.004 >  0.001]15993it [11:42, 81.56it/s, bound: 21 | nc: 1 | ncall: 87603 | eff(%): 18.256 | loglstar:   -inf <  2.430 <    inf | logz: -2.716 +/-  0.048 | dlogz:  0.004 >  0.001]16038it [11:42, 85.82it/s, bound: 21 | nc: 1 | ncall: 87679 | eff(%): 18.292 | loglstar:   -inf <  2.431 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.004 >  0.001]16086it [11:43, 83.65it/s, bound: 21 | nc: 1 | ncall: 87767 | eff(%): 18.328 | loglstar:   -inf <  2.431 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.004 >  0.001]16133it [11:44, 70.95it/s, bound: 21 | nc: 5 | ncall: 87862 | eff(%): 18.362 | loglstar:   -inf <  2.431 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.004 >  0.001]16180it [11:44, 75.11it/s, bound: 21 | nc: 3 | ncall: 87974 | eff(%): 18.392 | loglstar:   -inf <  2.432 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.004 >  0.001]16225it [11:45, 71.24it/s, bound: 21 | nc: 2 | ncall: 88057 | eff(%): 18.426 | loglstar:   -inf <  2.432 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.004 >  0.001]16271it [11:45, 68.87it/s, bound: 21 | nc: 1 | ncall: 88158 | eff(%): 18.457 | loglstar:   -inf <  2.432 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.003 >  0.001]16319it [11:46, 73.73it/s, bound: 21 | nc: 3 | ncall: 88267 | eff(%): 18.488 | loglstar:   -inf <  2.433 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.003 >  0.001]16367it [11:47, 67.21it/s, bound: 21 | nc: 1 | ncall: 88357 | eff(%): 18.524 | loglstar:   -inf <  2.433 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.003 >  0.001]16415it [11:48, 64.84it/s, bound: 21 | nc: 1 | ncall: 88468 | eff(%): 18.555 | loglstar:   -inf <  2.433 <    inf | logz: -2.715 +/-  0.048 | dlogz:  0.003 >  0.001]16461it [11:48, 66.70it/s, bound: 21 | nc: 1 | ncall: 88573 | eff(%): 18.585 | loglstar:   -inf <  2.434 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16507it [11:49, 68.03it/s, bound: 21 | nc: 1 | ncall: 88684 | eff(%): 18.613 | loglstar:   -inf <  2.434 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16554it [11:49, 86.61it/s, bound: 22 | nc: 1 | ncall: 88795 | eff(%): 18.643 | loglstar:   -inf <  2.434 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+16566it [11:50, 63.78it/s, bound: 22 | nc: 1 | ncall: 88821 | eff(%): 18.651 | loglstar:   -inf <  2.434 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16603it [11:51, 57.31it/s, bound: 22 | nc: 1 | ncall: 88901 | eff(%): 18.676 | loglstar:   -inf <  2.434 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16651it [11:52, 53.69it/s, bound: 22 | nc: 5 | ncall: 89003 | eff(%): 18.708 | loglstar:   -inf <  2.435 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16697it [11:52, 56.39it/s, bound: 22 | nc: 3 | ncall: 89134 | eff(%): 18.732 | loglstar:   -inf <  2.435 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.003 >  0.001]16744it [11:53, 57.58it/s, bound: 22 | nc: 8 | ncall: 89246 | eff(%): 18.762 | loglstar:   -inf <  2.435 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]16791it [11:54, 57.31it/s, bound: 22 | nc: 1 | ncall: 89364 | eff(%): 18.789 | loglstar:   -inf <  2.435 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]16838it [11:56, 37.93it/s, bound: 22 | nc: 3 | ncall: 89496 | eff(%): 18.814 | loglstar:   -inf <  2.436 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]16886it [11:57, 41.51it/s, bound: 22 | nc: 3 | ncall: 89708 | eff(%): 18.823 | loglstar:   -inf <  2.436 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]16933it [11:58, 44.95it/s, bound: 22 | nc: 2 | ncall: 89858 | eff(%): 18.844 | loglstar:   -inf <  2.436 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]16980it [11:59, 38.83it/s, bound: 22 | nc: 21 | ncall: 90007 | eff(%): 18.865 | loglstar:   -inf <  2.437 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001]17027it [12:01, 37.00it/s, bound: 22 | nc: 3 | ncall: 90189 | eff(%): 18.879 | loglstar:   -inf <  2.437 <    inf | logz: -2.714 +/-  0.048 | dlogz:  0.002 >  0.001] 17074it [12:01, 49.58it/s, bound: 23 | nc: 1 | ncall: 90371 | eff(%): 18.893 | loglstar:   -inf <  2.437 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+17084it [12:02, 40.04it/s, bound: 23 | nc: 1 | ncall: 90392 | eff(%): 18.900 | loglstar:   -inf <  2.437 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17121it [12:02, 45.60it/s, bound: 23 | nc: 1 | ncall: 90457 | eff(%): 18.927 | loglstar:   -inf <  2.438 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17168it [12:03, 52.92it/s, bound: 23 | nc: 4 | ncall: 90546 | eff(%): 18.961 | loglstar:   -inf <  2.438 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17216it [12:04, 59.29it/s, bound: 23 | nc: 3 | ncall: 90641 | eff(%): 18.994 | loglstar:   -inf <  2.438 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17264it [12:04, 64.32it/s, bound: 23 | nc: 1 | ncall: 90743 | eff(%): 19.025 | loglstar:   -inf <  2.438 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17312it [12:05, 63.07it/s, bound: 23 | nc: 3 | ncall: 90847 | eff(%): 19.056 | loglstar:   -inf <  2.439 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17360it [12:06, 66.53it/s, bound: 23 | nc: 1 | ncall: 90981 | eff(%): 19.081 | loglstar:   -inf <  2.439 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17407it [12:06, 65.94it/s, bound: 23 | nc: 1 | ncall: 91095 | eff(%): 19.109 | loglstar:   -inf <  2.439 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17455it [12:07, 67.80it/s, bound: 23 | nc: 7 | ncall: 91198 | eff(%): 19.140 | loglstar:   -inf <  2.439 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17502it [12:08, 64.47it/s, bound: 23 | nc: 3 | ncall: 91321 | eff(%): 19.165 | loglstar:   -inf <  2.439 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.002 >  0.001]17549it [12:09, 64.01it/s, bound: 23 | nc: 3 | ncall: 91445 | eff(%): 19.191 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17596it [12:09, 61.68it/s, bound: 23 | nc: 5 | ncall: 91582 | eff(%): 19.213 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17643it [12:10, 58.64it/s, bound: 23 | nc: 1 | ncall: 91718 | eff(%): 19.236 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17690it [12:11, 55.08it/s, bound: 23 | nc: 1 | ncall: 91854 | eff(%): 19.259 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17736it [12:12, 71.15it/s, bound: 24 | nc: 4 | ncall: 92004 | eff(%): 19.277 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:149: RuntimeWarning: divide by zero encountered in divide
+  return fduty/2*special.erfc(np.log(10**M_min/bins)/(np.sqrt(2)*np.log(10)*sigma))
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+/oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts/sampler.py:168: RuntimeWarning: invalid value encountered in power
+  n_m = fduty*((bins_m-M0)/M1)**alpha
+17747it [12:12, 57.66it/s, bound: 24 | nc: 1 | ncall: 92027 | eff(%): 19.285 | loglstar:   -inf <  2.440 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17785it [12:13, 63.51it/s, bound: 24 | nc: 2 | ncall: 92092 | eff(%): 19.312 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17832it [12:13, 64.16it/s, bound: 24 | nc: 1 | ncall: 92176 | eff(%): 19.346 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17878it [12:14, 68.19it/s, bound: 24 | nc: 1 | ncall: 92273 | eff(%): 19.375 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17925it [12:14, 70.52it/s, bound: 24 | nc: 1 | ncall: 92366 | eff(%): 19.406 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]17971it [12:15, 64.04it/s, bound: 24 | nc: 3 | ncall: 92461 | eff(%): 19.436 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]18018it [12:16, 66.70it/s, bound: 24 | nc: 1 | ncall: 92567 | eff(%): 19.465 | loglstar:   -inf <  2.441 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]18063it [12:17, 67.72it/s, bound: 24 | nc: 2 | ncall: 92666 | eff(%): 19.493 | loglstar:   -inf <  2.442 <    inf | logz: -2.713 +/-  0.048 | dlogz:  0.001 >  0.001]18110it [12:17, 66.89it/s, bound: 24 | nc: 2 | ncall: 92764 | eff(%): 19.523 | loglstar:   -inf <  2.442 <    inf | logz: -2.712 +/-  0.048 | dlogz:  0.001 >  0.001]18113it [12:17, 24.55it/s, +1500 | bound: 24 | nc: 1 | ncall: 94267 | eff(%): 21.142 | loglstar:   -inf <  2.451 <    inf | logz: -2.711 +/-  0.048 | dlogz:  0.000 >  0.001]
+
+Summary
+=======
+nlive: 1500
+niter: 18113
+ncall: 92767
+eff(%): 21.142
+logz: -2.711 +/-  0.049
+kld = 0.257 +/- 0.181
+
+Plotting...
+
+log10(M_min): 13.05 + 0.26/-0.65
+alpha: 2.26 + 0.46/-0.84
+
+Success! Saved to ../results/*_G20.5_logrmin-2.8_logrmax0.0_nbins22_zmin0.0zmax1.0_Lmax-25.0_N50_Planck_ndim2_Sigma0.0_dlogz0.001_nlive1500_auto_fsat12_frac1_bias_norm.npy :)
+
+Exception ignored in: <function Cosmology.__del__ at 0x7f55bcf84360>
+Traceback (most recent call last):
+  File "/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/pyccl/cosmology.py", line 464, in __del__
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function Pk2D.__del__ at 0x7f55bd040d60>
+Traceback (most recent call last):
+  File "/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/pyccl/pk2d.py", line 345, in __del__
+TypeError: 'NoneType' object is not callable

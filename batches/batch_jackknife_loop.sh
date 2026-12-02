@@ -170,15 +170,17 @@ G=20.5
 # done
 
 b=30
-L_method='minmax'
+L_method='max' #'minmax'
 # for b in '0' '10' '20' '30' '40' '50' '60'
 # do 
 #     for n_Lbins in '4' '3' '2'
 #     do
 #         for L_method in 'split' 'maxsplit'
 #         do
-fname="_b${b}_L${L_method}"
-cat > G${G}${fname}_wtheta_jackknife.sh << EOF
+for N in '35' '40' '45' '55' '60' '65'
+do
+    fname="_b${b}_L${L_method}_N${N}"
+    cat > G${G}${fname}_wtheta_jackknife.sh << EOF
 #!/bin/bash
 #SBATCH --partition=kipac,hns,normal
 #SBATCH --job-name=G${G}${fname}_wtheta_jackknife
@@ -193,10 +195,10 @@ source /home/users/mahlet/miniconda3/etc/profile.d/conda.sh
 cd /oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts
 conda activate quaia-env
 
-python -u jackknife.py wtheta 20.5 0.001 10 30 log --L_method ${L_method} 50 --b ${b} Planck --z_bins 0.0 1.0 2.0 3.0 4.6
+python -u jackknife.py wtheta 20.5 0.001 10 30 log --L_method ${L_method} ${N} --b ${b} Planck --z_bins 0.0 1.0 2.0 3.0 4.6
 EOF
 
 sbatch G${G}${fname}_wtheta_jackknife.sh
 #         done
 #     done
-# done
+done

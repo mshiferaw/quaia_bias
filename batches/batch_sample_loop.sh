@@ -15,7 +15,7 @@ conda activate pyccl-env
 zmin=(0.0 1.0 2.0 3.0)
 zmax=(1.0 2.0 3.0 4.6)
 Lmax=(-20.0 -25.0 -26.0 -27.0)
-
+thetamin=-2.8
 # for ndim in '2' '3'
 # do
 #     for i in "${!Lmax[@]}"
@@ -88,10 +88,11 @@ do
     do 
         for j in "${!zmin[@]}" 
         do
-            for thetamin in '-2.8' '-2.4' '-2.0' '-1.6' '-1.2' #'0.001' '0.002' '0.003' '0.004' '0.005' '0.006' '0.007' '0.008' '0.009' #'0.01'#'auto'
+            # for thetamin in '-2.8' '-2.4' '-2.0' '-1.6' '-1.2' #'0.001' '0.002' '0.003' '0.004' '0.005' '0.006' '0.007' '0.008' '0.009' #'0.01'#'auto'
+            for N in '35' '40' '45' '50' '55' '60' '65'
             # for thetamin in '-3.0' '-2.6' '-2.2' '-1.8' '-1.4' '-1.0' 
             do 
-                fname="_ndim${ndim}_zmin${zmin[j]}zmax${zmax[j]}_Lmax${Lmax[i]}_thetamin${thetamin}"
+                fname="_ndim${ndim}_zmin${zmin[j]}zmax${zmax[j]}_Lmax${Lmax[i]}_thetamin${thetamin}_N${N}"
                 cat > sample${fname}.sh << EOF
 #!/bin/bash
 #SBATCH --partition=kipac,hns,normal
@@ -108,8 +109,9 @@ cd /oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts
 conda activate pyccl-env
 
 # python -u sample.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --log_thetamin ${thetamin}
-python -u sampler.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --dlogz 0.001 --nlive 1500 --log_thetamin ${thetamin}
-python -u sampler.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --dlogz 0.001 --nlive 1500 --log_thetamin ${thetamin} --diag
+# python -u sampler.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --dlogz 0.001 --nlive 1500 --log_thetamin ${thetamin} --overwrite
+python -u sampler.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --dlogz 0.001 --nlive 1500 --log_thetamin ${thetamin} ${N}
+# python -u sampler.py ${ndim} ${zmin[j]} ${zmax[j]} ${Lmax[i]} --plot --dlogz 0.001 --nlive 1500 --log_thetamin ${thetamin} --diag --overwrite
 
 EOF
 
