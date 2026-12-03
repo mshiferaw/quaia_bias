@@ -70,12 +70,14 @@ rpbins = (thetabins*u.deg).to(u.rad)[:, None]*quaia.comoving_dist(dz, units = 'M
 
 ## Pick cosmology
 cosmo = 'Planck'
-N_jk = 50 #40 #20 #65 #50 #30 #15 #80
+# N_jk = 50 #40 #20 #65 #50 #30 #15 #80
 NFW_200c = ccl.halos.profiles.nfw.HaloProfileNFW(mass_def = '200c', concentration = c_m)
 d_hmf = [hmf(cosmo_planck18, bins, a) for a in da]
 d_b1 = [b1_E_func_tinker10(cosmo_planck18, bins, a) for a in da]
 d_NFW = [NFW_200c.fourier(cosmo_planck18, k_log, bins, a).T/bins for a in da]
-hartlap = (N_jk-nbins-2)/(N_jk-1)
+# hartlap = (N_jk-nbins-2)/(N_jk-1)
+
+seed = 0
 
 # create classes
 class CholeskySolver:
@@ -331,7 +333,7 @@ def log_det(C, ix_grid):
 
     return log_det_C, solve
    
-def loglike(x, log_det_C, wp, nbins, solve, dN_dz, ndim, theta_mask, sigma_fixed, fsat, frac, M_max = M_max, N = N_jk, fduty = 0, recenter_thetabins = True, n_bins = n_bins, bins_m = bins): # = theta_mask
+def loglike(x, log_det_C, wp, nbins, solve, dN_dz, ndim, theta_mask, sigma_fixed, fsat, frac, N, M_max = M_max, fduty = 0, recenter_thetabins = True, n_bins = n_bins, bins_m = bins): # = theta_mask #N = N_jk
 
     M_min, Alpha, sigma = [*x, sigma_fixed][:3] # assign sigma = default value if ndim==2
     
@@ -390,6 +392,8 @@ def main():
     parser.add_argument('--fsat', help="Mmin/M1", type = int, default = 12) #0.01
     parser.add_argument('--frac', help="fraction of Mmin/M1=12", type = float, default = 1) #0.01
     parser.add_argument('--diag', help="diagonal covariance", action=argparse.BooleanOptionalAction, default = False) #0.01
+    parser.add_argument('--overwrite', help="force the sampler to overwrite results", action=argparse.BooleanOptionalAction, default = False) #0.01
+    parser.add_argument("N_jk", help="number of jackkife regions", type = int)
     args = parser.parse_args()
 
     matplotlib.rcParams['ytick.labelsize'] = 18
@@ -397,6 +401,8 @@ def main():
     matplotlib.rcParams['axes.labelsize'] = 22
     matplotlib.rcParams['legend.fontsize'] = 18
     matplotlib.rcParams['axes.titlesize'] = 20
+    
+    hartlap = (args.N_jk-nbins-2)/(args.N_jk-1)
 
     ## Define parameters
     G_hi = 20.5
@@ -442,7 +448,9 @@ def main():
                                                                                                                cosmo, b))
     
     dN_dz = np.sum(stats.norm.pdf(dz[None, :], loc=tab_datahi_mask_zbin0['redshift_quaia'][:, None], scale=tab_datahi_mask_zbin0['redshift_quaia_err'][:, None]), axis = 0)
-    dN_dz /= np.sum(stats.norm.cdf(dz[-1], loc=tab_datahi_mask_zbin0['redshift_quaia'], scale=tab_datahi_mask_zbin0['redshift_quaia_err']))
+    # dN_dz /= np.sum(stats.norm.cdf(dz[-1], loc=tab_datahi_mask_zbin0['redshift_quaia'], scale=tab_datahi_mask_zbin0['redshift_quaia_err']))
+    dN_dz /= np.sum(stats.norm.cdf(dz[-1], loc=tab_datahi_mask_zbin0['redshift_quaia'], scale=tab_datahi_mask_zbin0['redshift_quaia_err']) -
+                        stats.norm.cdf(dz[0], loc=tab_datahi_mask_zbin0['redshift_quaia'], scale=tab_datahi_mask_zbin0['redshift_quaia_err']))
     H0_c_dN_dz_norm = ccl.background.h_over_h0(cosmo_planck18, da)*Planck18.H0.to(1/u.s)/constants.c.to(u.Mpc/u.s)*dN_dz**2
 
     if args.ndim == 2:
@@ -453,9 +461,12 @@ def main():
         diag = '_diag'
     else:
         diag = ''
-    file = '_G{}_logrmin{}_logrmax{}_nbins{}_zmin{}zmax{}_Lmax{}_{}_ndim{}{}_dlogz{}_nlive{}_{}_fsat{}_frac{}{}_bias'.format(G_hi, args.log_thetamin, log_thetamax, nbins_mask, args.zmin, args.zmax, args.Lmax, cosmo, args.ndim, sigma, args.dlogz, args.nlive, args.sample, args.fsat, args.frac, diag) #_N{}_{}_MC_b{}, N_jk, b) #z_bins[args.j], z_bins[args.j+1], 
+    file = '_G{}_logrmin{}_logrmax{}_nbins{}_zmin{}zmax{}_Lmax{}_N{}_{}_ndim{}{}_dlogz{}_nlive{}_{}_fsat{}_frac{}{}_bias_norm'.format(G_hi, args.log_thetamin, log_thetamax, nbins_mask, args.zmin, args.zmax, args.Lmax, args.N_jk, cosmo, args.ndim, sigma, args.dlogz, args.nlive, args.sample, args.fsat, args.frac, diag) #_N{}_{}_MC_b{}, N_jk, b) #z_bins[args.j], z_bins[args.j+1], 
     
     try:
+        
+        if args.overwrite:
+            raise FileNotFoundError
 
         for k, err_label in enumerate(err_labels[1:]):
             
@@ -471,14 +482,14 @@ def main():
 
         print('\nSampler already completed in this bin, exiting.\n')
 
-    except:
+    except FileNotFoundError:
         
         if (np.round(N_q/1000)>1):
 
             print('\nRunning new sampler...\n')
             
             C = np.load('../results/cov_wtheta_G{}_rmin{}_rmax{}_nbins{}_zmin{}zmax{}_Lmax{}_N{}_{}_MC_b{}.npy'.format(
-            G_hi, rmin, rmax, nbins, args.zmin, args.zmax, args.Lmax, N_jk, cosmo, b))
+            G_hi, rmin, rmax, nbins, args.zmin, args.zmax, args.Lmax, args.N_jk, cosmo, b))
             if args.diag == True:
                 C*=np.identity(len(C))
     
@@ -487,7 +498,7 @@ def main():
             # initialize our nested sampler
             with Pool(48, loglike, ptform,
                       logl_args=[log_det_C, wp_zbin_i[theta_mask], nbins_mask, solve, 
-                                 H0_c_dN_dz_norm.value, args.ndim, theta_mask, args.sigma, args.fsat, args.frac],
+                                 H0_c_dN_dz_norm.value, args.ndim, theta_mask, args.sigma, args.fsat, args.frac, args.N_jk],
                       ptform_args=[args.ndim]) as pool:
                 sampler = NestedSampler(pool.loglike, pool.prior_transform, args.ndim, nlive = args.nlive, rstate=np.random.default_rng([int(args.zmin), int(args.zmax), np.abs(int(args.Lmax))]), pool = pool, sample = args.sample)
 
@@ -500,7 +511,7 @@ def main():
             print()
             results.summary()
 
-            kld = kld_error(results, error='jitter')
+            kld = kld_error(results, error='jitter', rstate = np.random.default_rng(seed))
             print(f"kld = {np.mean(kld):.3f} +/- {np.std(kld):.3f}")
             
             if args.plot:
@@ -560,7 +571,7 @@ def main():
                 np.save('../results/err_{}{}'.format(err_labels[k+1],file), (lo, hi)) #_ndim{}_dlogz{}_nlive{}_{}.npy'.format(err_labels[k+1],
             print()
             
-            equal_weight_samples = dyfunc.resample_equal(samples, weights)
+            equal_weight_samples = dyfunc.resample_equal(samples, weights, rstate = np.random.default_rng(seed))
             
             for k, err_label in enumerate(err_labels[1:]):
                 np.save('../results/samples_{}{}'.format(err_label, file), equal_weight_samples[:,k]) #_ndim{}_dlogz{}_nlive{}_{}.npy'.format(err_label,
