@@ -9,14 +9,19 @@
 
 #conda init 
 conda activate quaia-env
-zmin=(0.0 1.0 2.0 3.0)
-zmax=(1.0 2.0 3.0 4.6)
-G=20.0
+# zmin=(0.0 1.0 2.0 3.0)
+# zmax=(1.0 2.0 3.0 4.6)
+zmin=(2.0)
+zmax=(4.6)
+# G=20.0
+G=20.5
 
-for Lmax in '-20.0' '-24.0' '-25.0' '-26.0' '-27.0'
+# for Lmax in '-20.0' '-24.0' '-25.0' '-26.0' '-27.0'
+for Lmax in '-20.0' '-25.0' '-26.0' '-27.0'
 do 
     cd /oak/stanford/orgs/kipac/users/mahlet/quaia_bias/scripts
-    python make_catalogs.py ${G} --z_bins 0.0 1.0 2.0 3.0 4.6 --L_max ${Lmax}
+    # python make_catalogs.py ${G} --z_bins 0.0 1.0 2.0 3.0 4.6 --L_max ${Lmax}
+    python make_catalogs.py ${G} --z_bins 2.0 4.6 --L_max ${Lmax}
     for j in "${!zmin[@]}" 
     do 
         fname="_zmin${zmin[j]}zmax${zmax[j]}_Lmax${Lmax}"
@@ -41,7 +46,7 @@ python selection_function_map.py ../data/quaia_G${G}${fname}.fits ../data/maps/s
 python generate_random.py ${G} 25 ${fname} 
 EOF
 
-            sbatch G${G}${fname}.sh
-        done
+        sbatch G${G}${fname}.sh
+        # done
     done
 done
