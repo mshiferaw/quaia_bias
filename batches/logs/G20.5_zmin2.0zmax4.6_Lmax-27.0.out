@@ -1,0 +1,86 @@
+Starting batch job
+Running selection function with fn_catalog=../data/quaia_G20.5_zmin2.0zmax4.6_Lmax-27.0.fits, fn_selfunc=../data/maps/selection_function_NSIDE64_G20.5_zmin2.0zmax4.6_Lmax-27.0.fits, fn_parentcat=../data/quaia_G20.5.fits, map_names=['dust', 'stars', 'm10', 'mcs', 'unwise', 'unwisescan', 'mcsunwise', 'zodi1.25', 'zodi3.4', 'zodi4.6']
+Loading data
+Making QSO map
+Map templates: ['dust', 'stars', 'm10', 'mcs', 'unwise', 'unwisescan', 'mcsunwise', 'zodi1.25', 'zodi3.4', 'zodi4.6']
+Dustmap already exists, loading from ../data/maps/map_dust_NSIDE64.npy
+Star map already exists, loading from ../data/maps/map_stars_NSIDE64.npy
+M10 map already exists, loading from ../data/maps/map_m10_NSIDE64.npy
+MCs map already exists, loading from ../data/maps/map_mcs_NSIDE64.npy
+unWISE map already exists, loading from ../data/maps/map_unwise_NSIDE64.npy
+unWISE scan map already exists, loading from ../data/maps/map_unwisescan_NSIDE64.npy
+MCs map already exists, loading from ../data/maps/map_mcsunwise_NSIDE64.npy
+Zodi map already exists, loading from ../data/maps/map_zodi1.25_NSIDE64.npy
+Zodi map already exists, loading from ../data/maps/map_zodi3.4_NSIDE64.npy
+Zodi map already exists, loading from ../data/maps/map_zodi4.6_NSIDE64.npy
+Constructing X
+(10, 49152)
+(10, 49152)
+Getting indices to fit
+err min max: 0.0 5.0
+Training fitter
+X_train: (38695, 10) y_train: (38695,)
+y_train min: 1.0 y_train: 25.0
+fit_mean = True
+n params: 10
+parameter names: ('mean:value', 'kernel:k1:log_constant', 'kernel:k2:metric:log_M_0_0', 'kernel:k2:metric:log_M_1_1', 'kernel:k2:metric:log_M_2_2', 'kernel:k2:metric:log_M_3_3', 'kernel:k2:metric:log_M_4_4', 'kernel:k2:metric:log_M_5_5', 'kernel:k2:metric:log_M_6_6', 'kernel:k2:metric:log_M_7_7', 'kernel:k2:metric:log_M_8_8', 'kernel:k2:metric:log_M_9_9')
+paramters init: [ 0.         -3.35616138 -0.5         1.5        -1.          5.
+  0.8         0.         10.          1.          1.          1.        ]
+y minmax 0.0 3.2188758248682006
+yerr: [2.         2.44948974 2.23606798 ... 2.44948974 2.23606798 1.73205081] [0.5        0.40824829 0.4472136  ... 0.40824829 0.4472136  0.57735027]
+p compute: [ 0.         -3.35616138 -0.5         1.5        -1.          5.
+  0.8         0.         10.          1.          1.          1.        ]
+lnlike compute: -29899.769657178724
+Minimizing
+  message: Optimization terminated successfully.
+  success: True
+   status: 0
+      fun: 29858.736335254252
+        x: [ 1.051e+00 -3.400e+00 -8.820e-01  4.928e+00  2.312e-01
+             1.385e+00  1.048e+00  2.404e+00  8.488e+01  4.627e-01
+             1.655e+01  1.329e+02]
+      nit: 51
+      jac: [-6.092e-06  6.065e-06 -1.128e-06  1.561e-07 -4.584e-06
+             1.303e-06 -1.689e-06 -2.860e-06 -2.161e-34  2.143e-06
+            -1.115e-09 -1.240e-58]
+ hess_inv: [[ 2.738e-02 -1.392e-02 ...  1.252e+01  1.040e+02]
+            [-1.392e-02  7.530e-02 ...  6.860e+02  5.698e+03]
+            ...
+            [ 1.252e+01  6.860e+02 ...  3.052e+08  2.535e+09]
+            [ 1.040e+02  5.698e+03 ...  2.535e+09  2.105e+10]]
+     nfev: 58
+     njev: 58
+p post op: [  1.05125217  -3.39984108  -0.88204053   4.92819075   0.23122159
+   1.38544002   1.04846779   2.40393283  84.88327182   0.46268451
+  16.54855032 132.89603885]
+lnlike final: -29858.736335254252
+Predicting
+setting the output map dtype to [dtype('float64')]
+predict p: [  1.05125217  -3.39984108  -0.88204053   4.92819075   0.23122159
+   1.38544002   1.04846779   2.40393283  84.88327182   0.46268451
+  16.54855032 132.89603885]
+Saving ypred map to ../data/maps/y_pred_selection_function_NSIDE64_G20.5_zmin2.0zmax4.6_Lmax-27.0.fits
+y_pred_full: [3.18262083 3.70734325 4.55349746 ... 3.94366186 4.12694739 4.06365043]
+0
+RMSE: 1.8044343471117847
+Making selection function map
+setting the output map dtype to [dtype('float64')]
+Number of clean healpixels: 479 (Total: 49152)
+Using parent catalog to determine zero-probability pixels
+(If i_keep also passed, will be ignored!)
+min: 0.0, max: 2.1021795607478992
+map_prob: [0.43197318 0.50319311 0.61804057 ... 0.53526834 0.56014546 0.55155424]
+Saved map to ../data/maps/selection_function_NSIDE64_G20.5_zmin2.0zmax4.6_Lmax-27.0.fits!
+Time: 37494.88724374771 s (624.9147873957952 min)
+allsky 
+../data/randoms/random_G20.5_zmin2.0zmax4.6_Lmax-27.0_25x.fits
+Loading data
+Number of data sources: 132104
+Estimating reduction factor
+Sel func min and max: 0.0 2.1021795607478992
+Subsampling by 0.209 for probability map
+Generating random with 25 times N_data
+Sel func min and max: 0.0 2.1021795607478992
+Subsampling by 0.210 for probability map
+Number of final random sources: 3304829
+Wrote random to ../data/randoms/random_G20.5_zmin2.0zmax4.6_Lmax-27.0_25x.fits!

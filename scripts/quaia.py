@@ -833,10 +833,12 @@ def make_bins(G, bb, prebinned, cuts = None, method = None, tab_gcat = None, tab
     try:
         fn_randhi_bin0 = '../data/randoms/random{}{}_{}x.fits'.format(fname, allsky, fac_rand)
         tab_randhi_bin0 = Table.read(fn_randhi_bin0)
-    except:
-        tab_randhi_bin0 = tab_datahi_bin0
-        print('Random catalog is not computed, do not use output')
-
+    # except:
+    #     tab_randhi_bin0 = tab_datahi_bin0
+    #     print('Random catalog is not computed, do not use output')
+    except Exception as e:
+        raise FileNotFoundError(f'Missing randoms: {fn_randhi_bin0}') from e
+        
     # get the pixel indices for objects in each random bin
     pixel_indices_randhi_bin0 = hp.ang2pix(NSIDE, tab_randhi_bin0['ra'], tab_randhi_bin0['dec'], lonlat=True)
     
