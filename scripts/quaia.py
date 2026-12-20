@@ -156,7 +156,7 @@ def comoving_dist(z, units = 'Mpc/h', cosmo = Planck18): #0.6844, units = 'Mpc/h
         return comoving_r.to(u.pc)
 
 def absolute(tab_datalo, G, dust = np.load('../data/maps/map_dust_NSIDE64.npy'), h = 0.6844, NSIDE = NSIDE, 
-             k = np.loadtxt('../data/maps/datafile4.txt'), Om0 = None, plot = False, color1 = None, color2 = None):
+             k = np.loadtxt('../data/maps/datafile4.txt'), Om0 = None, plot = False, color1 = None, color2 = None, log_L = False):
     
     r"""Transforms apparent to absolute magnitude.
     
@@ -245,6 +245,11 @@ def absolute(tab_datalo, G, dust = np.load('../data/maps/map_dust_NSIDE64.npy'),
     
     tab_datalo['M_i']=m_i-25-5*np.log10(d)-A_i-K_i # d is in Mpc
     
+    if log_L == True:
+        
+        # (a) rest-frame ~2500 A (7470 A / 3): no spectral assumption needed
+        tab_datalo['log_L'] = 35.24 - 0.4*tab_datalo['M_i']
+        
     return d
 
 def L_bol(tab_datalo):

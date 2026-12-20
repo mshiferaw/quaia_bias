@@ -9,3 +9,34 @@ G20.5_zmin2.0zmax4.6_Lmax-20.0: 0.27              235645 vs 322966
   warnings.warn("One or more input array has non-native endianness!  A copy will"\
 DD: 0.15146099999999998
 DR: 6.540191
+RR: 53.759799
+saved to _G20.5_rmin0.001_rmax10.0_nbins30_zmin2.0zmax4.6_Lmax-20.0_Planck_MC_b30
+Pixels masked by MC but not already by selfunc: 3071
+G20.5_zmin2.0zmax4.6_Lmax-25.0: 0.27              235645 vs 322966
+/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/Corrfunc/utils.py:918: UserWarning: One or more input array has non-native endianness!  A copy will be made with the correct endianness.
+  warnings.warn("One or more input array has non-native endianness!  A copy will"\
+DD: 0.144876
+DR: 6.475256
+RR: 53.377928
+saved to _G20.5_rmin0.001_rmax10.0_nbins30_zmin2.0zmax4.6_Lmax-25.0_Planck_MC_b30
+Pixels masked by MC but not already by selfunc: 2880
+G20.5_zmin2.0zmax4.6_Lmax-26.0: 0.28              212152 vs 296213
+/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/Corrfunc/utils.py:918: UserWarning: One or more input array has non-native endianness!  A copy will be made with the correct endianness.
+  warnings.warn("One or more input array has non-native endianness!  A copy will"\
+DD: 0.12637600000000004
+DR: 5.265315
+RR: 42.32324
+saved to _G20.5_rmin0.001_rmax10.0_nbins30_zmin2.0zmax4.6_Lmax-26.0_Planck_MC_b30
+Pixels masked by MC but not already by selfunc: 1312
+G20.5_zmin2.0zmax4.6_Lmax-27.0: 0.35              86180 vs 132104
+/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/Corrfunc/utils.py:918: UserWarning: One or more input array has non-native endianness!  A copy will be made with the correct endianness.
+  warnings.warn("One or more input array has non-native endianness!  A copy will"\
+DD: 0.034700999999999996
+DR: 1.120299
+RR: 6.400056
+saved to _G20.5_rmin0.001_rmax10.0_nbins30_zmin2.0zmax4.6_Lmax-27.0_Planck_MC_b30
+done!
+Exception ignored in: <function Cosmology.__del__ at 0x7fd1eeea5800>
+Traceback (most recent call last):
+  File "/home/groups/tabel/mahlet/pyccl-env/lib/python3.12/site-packages/pyccl/cosmology.py", line 464, in __del__
+TypeError: 'NoneType' object is not callable
